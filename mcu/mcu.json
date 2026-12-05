@@ -1,0 +1,3128 @@
+{
+  "$schema": "./saga.schema.json",
+  "schemaVersion": "1.0",
+  "saga": {
+    "id": "mcu",
+    "title": "MCU Timeline",
+    "description": "Every Marvel Studios film, series season, special and short in in-universe order, drawn as lines of a transit map. Where a film lands mid-season, the season is split into episode ranges, so the List view is a single watch order you can tick off. The Netflix and Marvel TV shows run on the Sacred Timeline itself, while the Fox and Sony universes run beside it and curve in where they cross over, up to *Avengers: Doomsday* and *Secret Wars*.",
+    "disclaimer": "Fan-made and unofficial. Not affiliated with or endorsed by Marvel Studios, Disney or Sony Pictures.",
+    "updated": "2026-12-05",
+    "language": "en-AU"
+  },
+  "theme": {
+    "accent": "#e62429",
+    "displayFont": "Barlow Condensed",
+    "textFont": "Barlow"
+  },
+  "labels": {
+    "lines": "Universes",
+    "line": "Universe",
+    "timeAxis": "In-universe year",
+    "releaseAxis": "Release year",
+    "inUniverseOrder": "In-universe order",
+    "releaseOrder": "Release order",
+    "highlights": "Interchanges: where the universes meet",
+    "highlightKey": "Interchange (a major crossover)",
+    "places": "Universes visited",
+    "parts": "Episodes",
+    "allScope": "All universes",
+    "search": "Find a title or character",
+    "excluded": "Left out",
+    "sources": "Sources",
+    "upcoming": "Upcoming"
+  },
+  "calendar": {
+    "eras": [
+      {
+        "before": 0,
+        "format": "{abs} BC"
+      },
+      {
+        "format": "{year}"
+      }
+    ]
+  },
+  "types": [
+    {
+      "id": "film",
+      "label": "Film"
+    },
+    {
+      "id": "series",
+      "label": "Series"
+    },
+    {
+      "id": "animated",
+      "label": "Animated"
+    },
+    {
+      "id": "special",
+      "label": "Special / One-Shot"
+    },
+    {
+      "id": "short",
+      "label": "Short / web"
+    }
+  ],
+  "linkKinds": [
+    {
+      "id": "direct",
+      "label": "Direct crossover (same character or story carries over)",
+      "style": "solid"
+    },
+    {
+      "id": "reference",
+      "label": "Cameo, reference or tease",
+      "style": "dashed"
+    },
+    {
+      "id": "branch",
+      "label": "Alternate universe branching from this moment",
+      "style": "dotted"
+    }
+  ],
+  "lines": [
+    {
+      "id": "anim",
+      "name": "What If…? multiverse",
+      "subtitle": "One universe per episode, plus Marvel Zombies",
+      "color": "#6a4cff",
+      "description": "Marvel Studios Animation. Each What If…? episode is its own universe, placed by its own year beside the Sacred Timeline moment it branches from; the finales, set across the multiverse, sit with their season. Episode-to-episode lines show universes that recur or team up. The watch list keeps the show as three seasons."
+    },
+    {
+      "id": "m616",
+      "name": "Sacred Timeline",
+      "designation": "Earth-616",
+      "subtitle": "Marvel Studios, Netflix and Marvel TV",
+      "color": "#e62429",
+      "description": "The main MCU: films, Disney+ series, Special Presentations, One-Shots and shorts, plus the Netflix Defenders shows and Marvel Television’s ABC, Hulu and Freeform series, which share this universe.",
+      "primary": true
+    },
+    {
+      "id": "e838",
+      "name": "Earth-838",
+      "subtitle": "Illuminati world, seen in Doctor Strange 2",
+      "color": "#3a8d4f",
+      "description": "Named on screen in Multiverse of Madness. Its Illuminati include variants of characters seen elsewhere (Black Bolt, Professor X, Captain Carter, Maria Rambeau), but none shares those characters’ stories, so no links are drawn for them."
+    },
+    {
+      "id": "e828",
+      "name": "Earth-828",
+      "subtitle": "Fantastic Four: First Steps",
+      "color": "#14a39a",
+      "description": "The retro-futurist reality of Marvel’s new Fantastic Four. Number given on screen in First Steps."
+    },
+    {
+      "id": "fox",
+      "name": "Fox X-Men",
+      "designation": "Earth-10005",
+      "subtitle": "X-Men and Deadpool films",
+      "color": "#e0a800",
+      "description": "Fox’s X-Men and Deadpool films. Days of Future Past rewrote this timeline. Earth-10005 is Marvel.com’s designation, and Deadpool & Wolverine uses it on screen."
+    },
+    {
+      "id": "blade",
+      "name": "Blade",
+      "designation": "Earth-26320",
+      "subtitle": "New Line trilogy",
+      "color": "#5f7a2c",
+      "description": "Wesley Snipes’ Blade films. Earth-26320 is Marvel.com’s designation."
+    },
+    {
+      "id": "dd03",
+      "name": "Daredevil",
+      "designation": "Earth-701306",
+      "subtitle": "Daredevil (2003), Elektra",
+      "color": "#a0522d",
+      "description": "Fox’s Daredevil and its Elektra spin-off. Earth-701306 is a Marvel reference-guide designation, not one Marvel.com has published."
+    },
+    {
+      "id": "ff05",
+      "name": "Fantastic Four",
+      "designation": "Earth-121698",
+      "subtitle": "Fox, 2005–07",
+      "color": "#e07b20",
+      "description": "Fox’s first two Fantastic Four films. Earth-121698 is a Marvel reference-guide designation, not one Marvel.com has published."
+    },
+    {
+      "id": "raimi",
+      "name": "Raimi Spider-Man",
+      "designation": "Earth-96283",
+      "subtitle": "Tobey Maguire",
+      "color": "#1f6fd1",
+      "description": "Sam Raimi’s trilogy. Earth-96283 is Marvel.com’s designation."
+    },
+    {
+      "id": "webb",
+      "name": "Amazing Spider-Man",
+      "designation": "Earth-120703",
+      "subtitle": "Andrew Garfield",
+      "color": "#0aa5c8",
+      "description": "Marc Webb’s duology. Earth-120703 is the Official Handbook designation, not one Marvel.com has published."
+    },
+    {
+      "id": "ssu",
+      "name": "Sony’s Spider-Man Universe",
+      "designation": "Earth-688",
+      "subtitle": "Venom and co.",
+      "color": "#7d8a97",
+      "description": "Sony’s live-action Spider-Man spin-offs. Across the Spider-Verse labels this world Earth-688 on screen."
+    },
+    {
+      "id": "sv",
+      "name": "Spider-Verse · Miles’ Earth-1610",
+      "subtitle": "Sony Animation",
+      "color": "#e0559a",
+      "description": "Sony Pictures Animation. The films hop between many Earths; Miles Morales’ home is Earth-1610 (often written 1610B). It references the MCU rather than crossing into it."
+    }
+  ],
+  "entries": [
+    {
+      "id": "eow",
+      "title": "Eyes of Wakanda",
+      "line": "m616",
+      "type": "animated",
+      "released": "2025-08-01",
+      "time": -1260,
+      "when": "1260 BC – 1896",
+      "summary": "Wakanda’s Hatut Zeraze recover stolen vibranium across history, from the Trojan War to the 1896 Battle of Adwa. Reintroduces the Iron Fist."
+    },
+    {
+      "id": "cafa",
+      "title": "Captain America: The First Avenger",
+      "line": "m616",
+      "type": "film",
+      "released": "2011-07-22",
+      "time": 1943,
+      "when": "1943–45",
+      "summary": "Steve Rogers becomes Captain America, fights HYDRA and the Red Skull for the Tesseract, and is frozen in the ice."
+    },
+    {
+      "id": "oscarter",
+      "title": "Agent Carter (One-Shot)",
+      "line": "m616",
+      "type": "special",
+      "released": "2013-09-24",
+      "time": 1946,
+      "when": "1946",
+      "summary": "Marvel One-Shot, released before the series. Peggy’s solo mission at the S.S.R., a year after Steve’s disappearance; its closing tag shows her later co-founding S.H.I.E.L.D."
+    },
+    {
+      "id": "ac1",
+      "title": "Marvel’s Agent Carter · Season 1",
+      "shortTitle": "Agent Carter · Season 1",
+      "line": "m616",
+      "type": "series",
+      "released": "2015-01-06",
+      "time": 1946,
+      "when": "1946",
+      "summary": "Peggy Carter and Edwin Jarvis at the New York S.S.R. (8 episodes).",
+      "network": "ABC"
+    },
+    {
+      "id": "ac2",
+      "title": "Marvel’s Agent Carter · Season 2",
+      "shortTitle": "Agent Carter · Season 2",
+      "line": "m616",
+      "type": "series",
+      "released": "2016-01-19",
+      "time": 1947,
+      "when": "1947",
+      "summary": "Peggy moves to the Los Angeles S.S.R.; Zero Matter (10 episodes).",
+      "network": "ABC"
+    },
+    {
+      "id": "ff",
+      "title": "The Fantastic Four: First Steps",
+      "line": "e828",
+      "type": "film",
+      "released": "2025-07-25",
+      "time": 1964,
+      "when": "1964 on Earth-828 (mid-credits 1968)",
+      "summary": "Reed, Sue, Johnny and Ben face Galactus and the Silver Surfer in a retro-futurist 1960s on their own Earth. Mid-credits, four years on: Doctor Doom with Franklin. Nothing before it is required viewing; Disney+ lists it after Thunderbolts*, by release."
+    },
+    {
+      "id": "cm",
+      "title": "Captain Marvel",
+      "line": "m616",
+      "type": "film",
+      "released": "2019-03-08",
+      "time": 1995,
+      "when": "1995",
+      "summary": "Carol Danvers, a young Nick Fury, the Skrulls and the Tesseract. Its mid-credits scene is set in 2018: watch it later, after Infinity War."
+    },
+    {
+      "id": "im",
+      "title": "Iron Man",
+      "line": "m616",
+      "type": "film",
+      "released": "2008-05-02",
+      "time": 2010,
+      "when": "2010",
+      "summary": "Tony Stark builds the suit. The film that launched the MCU."
+    },
+    {
+      "id": "im2",
+      "title": "Iron Man 2",
+      "line": "m616",
+      "type": "film",
+      "released": "2010-05-07",
+      "time": 2011,
+      "when": "2011",
+      "summary": "Whiplash, War Machine and the arrival of Black Widow."
+    },
+    {
+      "id": "tih",
+      "title": "The Incredible Hulk",
+      "line": "m616",
+      "type": "film",
+      "released": "2008-06-13",
+      "time": 2011,
+      "when": "2011",
+      "summary": "Bruce Banner on the run; Abomination; Tony Stark’s closing cameo."
+    },
+    {
+      "id": "funny",
+      "title": "A Funny Thing Happened on the Way to Thor’s Hammer",
+      "line": "m616",
+      "type": "special",
+      "released": "2011-10-25",
+      "time": 2011,
+      "when": "2011",
+      "summary": "One-Shot: Coulson stops a robbery on the way to New Mexico."
+    },
+    {
+      "id": "thor",
+      "title": "Thor",
+      "line": "m616",
+      "type": "film",
+      "released": "2011-05-06",
+      "time": 2011,
+      "when": "2011",
+      "summary": "Thor is exiled to New Mexico; Loki’s first scheme."
+    },
+    {
+      "id": "consultant",
+      "title": "The Consultant (One-Shot)",
+      "line": "m616",
+      "type": "special",
+      "released": "2011-09-13",
+      "time": 2011,
+      "when": "2011",
+      "summary": "Coulson and Sitwell sabotage the Abomination’s recruitment to the Avengers Initiative."
+    },
+    {
+      "id": "avengers",
+      "title": "The Avengers",
+      "line": "m616",
+      "type": "film",
+      "released": "2012-05-04",
+      "time": 2012,
+      "when": "May 2012",
+      "summary": "The team assembles against Loki and the Chitauri in New York."
+    },
+    {
+      "id": "item47",
+      "title": "Item 47 (One-Shot)",
+      "line": "m616",
+      "type": "special",
+      "released": "2012-09-25",
+      "time": 2012,
+      "when": "2012",
+      "summary": "A couple finds a Chitauri gun after the Battle of New York."
+    },
+    {
+      "id": "im3",
+      "title": "Iron Man 3",
+      "line": "m616",
+      "type": "film",
+      "released": "2013-05-03",
+      "time": 2012.9,
+      "when": "Christmas 2012",
+      "summary": "Tony’s PTSD, Extremis and the fake Mandarin, Trevor Slattery."
+    },
+    {
+      "id": "ahtk",
+      "title": "All Hail the King (One-Shot)",
+      "line": "m616",
+      "type": "special",
+      "released": "2014-02",
+      "time": 2013,
+      "when": "2013",
+      "summary": "Trevor Slattery in prison learns the real Mandarin exists. Paid off in Shang-Chi."
+    },
+    {
+      "id": "aos1a",
+      "title": "Agents of S.H.I.E.L.D. · S1 Ep 1–7",
+      "shortTitle": "S.H.I.E.L.D. S1 Ep 1–7",
+      "line": "m616",
+      "type": "series",
+      "released": "2013-09-24",
+      "time": 2013.6,
+      "when": "Autumn 2013",
+      "summary": "“Pilot” to “The Hub”. Coulson, back from the dead, forms his team. Stop before episode 8.",
+      "network": "ABC"
+    },
+    {
+      "id": "tdw",
+      "title": "Thor: The Dark World",
+      "line": "m616",
+      "type": "film",
+      "released": "2013-11-08",
+      "time": 2013.8,
+      "when": "Nov 2013",
+      "summary": "Malekith and the Aether (the Reality Stone); the Convergence hits London."
+    },
+    {
+      "id": "aos1b",
+      "title": "Agents of S.H.I.E.L.D. · S1 Ep 8–16",
+      "shortTitle": "S.H.I.E.L.D. S1 Ep 8–16",
+      "line": "m616",
+      "type": "series",
+      "released": "2013-11-19",
+      "time": 2013.85,
+      "when": "Nov 2013 – Apr 2014",
+      "summary": "Starts with “The Well”, cleaning up after the Battle of Greenwich. Stop after “End of the Beginning” (ep 16).",
+      "network": "ABC"
+    },
+    {
+      "id": "catws",
+      "title": "Captain America: The Winter Soldier",
+      "line": "m616",
+      "type": "film",
+      "released": "2014-04-04",
+      "time": 2014.2,
+      "when": "Apr 2014",
+      "summary": "HYDRA is revealed inside S.H.I.E.L.D.; Bucky returns as the Winter Soldier."
+    },
+    {
+      "id": "aos1c",
+      "title": "Agents of S.H.I.E.L.D. · S1 Ep 17–22",
+      "shortTitle": "S.H.I.E.L.D. S1 Ep 17–22",
+      "line": "m616",
+      "type": "series",
+      "released": "2014-04-08",
+      "time": 2014.25,
+      "when": "Apr – May 2014",
+      "summary": "Starts with “Turn, Turn, Turn”, set during the film’s climax: S.H.I.E.L.D. falls and Ward is HYDRA.",
+      "network": "ABC"
+    },
+    {
+      "id": "gotg",
+      "title": "Guardians of the Galaxy",
+      "line": "m616",
+      "type": "film",
+      "released": "2014-08-01",
+      "time": 2014.4,
+      "when": "2014",
+      "summary": "Star-Lord’s team forms around the Power Stone."
+    },
+    {
+      "id": "groot1",
+      "title": "I Am Groot · S1 Ep 1",
+      "line": "m616",
+      "type": "short",
+      "released": "2022-08-10",
+      "time": 2014.45,
+      "when": "2014",
+      "summary": "“Little Life”: Baby Groot’s first day, right after the film."
+    },
+    {
+      "id": "gotg2",
+      "title": "Guardians of the Galaxy Vol. 2",
+      "line": "m616",
+      "type": "film",
+      "released": "2017-05-05",
+      "time": 2014.5,
+      "when": "2014",
+      "summary": "Peter Quill meets his father, Ego."
+    },
+    {
+      "id": "groot2",
+      "title": "I Am Groot · S1 Ep 2–5 and Season 2",
+      "line": "m616",
+      "type": "short",
+      "released": "2022-08-10",
+      "time": 2014.55,
+      "when": "2014",
+      "summary": "The rest of the shorts, with Teen Groot’s gradual growth. Season 2 arrived 6 September 2023."
+    },
+    {
+      "id": "dd1",
+      "title": "Daredevil · Season 1",
+      "line": "m616",
+      "type": "series",
+      "released": "2015-04-10",
+      "time": 2014.6,
+      "when": "2014–15",
+      "summary": "Matt Murdock vs Wilson Fisk in a Hell’s Kitchen rebuilt after the Battle of New York (13 episodes).",
+      "network": "Netflix"
+    },
+    {
+      "id": "aos2a",
+      "title": "Agents of S.H.I.E.L.D. · S2 Ep 1–10",
+      "shortTitle": "S.H.I.E.L.D. S2 Ep 1–10",
+      "line": "m616",
+      "type": "series",
+      "released": "2014-09-23",
+      "time": 2014.7,
+      "when": "Late 2014",
+      "summary": "Rebuilding S.H.I.E.L.D. against HYDRA, up to Skye’s Terrigenesis in “What They Become”.",
+      "network": "ABC"
+    },
+    {
+      "id": "jj1",
+      "title": "Jessica Jones · Season 1",
+      "line": "m616",
+      "type": "series",
+      "released": "2015-11-20",
+      "time": 2015,
+      "when": "2015",
+      "summary": "Jessica vs Kilgrave; Luke Cage introduced (13 episodes).",
+      "network": "Netflix"
+    },
+    {
+      "id": "aos2b",
+      "title": "Agents of S.H.I.E.L.D. · S2 Ep 11–19",
+      "shortTitle": "S.H.I.E.L.D. S2 Ep 11–19",
+      "line": "m616",
+      "type": "series",
+      "released": "2015-03-03",
+      "time": 2015.1,
+      "when": "Early 2015",
+      "summary": "Afterlife and the Inhumans, up to “The Dirty Half Dozen”, which leads straight into Age of Ultron.",
+      "network": "ABC"
+    },
+    {
+      "id": "aou",
+      "title": "Avengers: Age of Ultron",
+      "line": "m616",
+      "type": "film",
+      "released": "2015-05-01",
+      "time": 2015.3,
+      "when": "May 2015",
+      "summary": "Ultron, Sokovia, and the birth of Vision. Coulson’s helicarrier saves the day."
+    },
+    {
+      "id": "aos2c",
+      "title": "Agents of S.H.I.E.L.D. · S2 Ep 20–22",
+      "shortTitle": "S.H.I.E.L.D. S2 Ep 20–22",
+      "line": "m616",
+      "type": "series",
+      "released": "2015-05-05",
+      "time": 2015.35,
+      "when": "May 2015",
+      "summary": "From “Scars”: the fallout of Sokovia and the Inhuman war; season finale.",
+      "network": "ABC"
+    },
+    {
+      "id": "antman",
+      "title": "Ant-Man",
+      "line": "m616",
+      "type": "film",
+      "released": "2015-07-17",
+      "time": 2015.5,
+      "when": "2015",
+      "summary": "Scott Lang inherits Hank Pym’s suit."
+    },
+    {
+      "id": "whih",
+      "title": "WHIH Newsfront (web series)",
+      "line": "m616",
+      "type": "short",
+      "released": "2015",
+      "time": 2015.55,
+      "when": "2015–16",
+      "summary": "In-world news broadcasts covering Ant-Man and the road to Civil War."
+    },
+    {
+      "id": "dd2a",
+      "title": "Daredevil · S2 Ep 1–4",
+      "line": "m616",
+      "type": "series",
+      "released": "2016-03-18",
+      "time": 2015.6,
+      "when": "2015–16",
+      "summary": "The Punisher arrives in Hell’s Kitchen.",
+      "network": "Netflix"
+    },
+    {
+      "id": "lc1a",
+      "title": "Luke Cage · S1 Ep 1–4",
+      "line": "m616",
+      "type": "series",
+      "released": "2016-09-30",
+      "time": 2015.65,
+      "when": "2015–16",
+      "summary": "Luke in Harlem; Cottonmouth.",
+      "network": "Netflix"
+    },
+    {
+      "id": "dd2b",
+      "title": "Daredevil · S2 Ep 5–11",
+      "line": "m616",
+      "type": "series",
+      "released": "2016-03-18",
+      "time": 2015.7,
+      "when": "2015–16",
+      "summary": "Elektra returns; Frank Castle’s trial; the Hand.",
+      "network": "Netflix"
+    },
+    {
+      "id": "lc1b",
+      "title": "Luke Cage · S1 Ep 5–8",
+      "line": "m616",
+      "type": "series",
+      "released": "2016-09-30",
+      "time": 2015.75,
+      "when": "2015–16",
+      "summary": "Luke’s past at Seagate; Diamondback emerges.",
+      "network": "Netflix"
+    },
+    {
+      "id": "dd2c",
+      "title": "Daredevil · S2 Ep 12–13",
+      "line": "m616",
+      "type": "series",
+      "released": "2016-03-18",
+      "time": 2015.8,
+      "when": "2015–16",
+      "summary": "Season finale against the Hand.",
+      "network": "Netflix"
+    },
+    {
+      "id": "lc1c",
+      "title": "Luke Cage · S1 Ep 9–13",
+      "line": "m616",
+      "type": "series",
+      "released": "2016-09-30",
+      "time": 2015.82,
+      "when": "2015–16",
+      "summary": "Diamondback and Luke’s arrest.",
+      "network": "Netflix"
+    },
+    {
+      "id": "aos3a",
+      "title": "Agents of S.H.I.E.L.D. · S3 Ep 1–10",
+      "shortTitle": "S.H.I.E.L.D. S3 Ep 1–10",
+      "line": "m616",
+      "type": "series",
+      "released": "2015-09-29",
+      "time": 2015.85,
+      "when": "Late 2015",
+      "summary": "The Secret Warriors, ATCU and Hive’s planet, up to “Maveth”.",
+      "network": "ABC"
+    },
+    {
+      "id": "aos3b",
+      "title": "Agents of S.H.I.E.L.D. · S3 Ep 11–19",
+      "shortTitle": "S.H.I.E.L.D. S3 Ep 11–19",
+      "line": "m616",
+      "type": "series",
+      "released": "2016-03-08",
+      "time": 2016,
+      "when": "Early 2016",
+      "summary": "After a time jump: Hive, and the Sokovia Accords being drafted. Stop after “Failed Experiments” (ep 19).",
+      "network": "ABC"
+    },
+    {
+      "id": "if1",
+      "title": "Iron Fist · Season 1",
+      "line": "m616",
+      "type": "series",
+      "released": "2017-03-17",
+      "time": 2016.1,
+      "when": "2016",
+      "summary": "Danny Rand returns from K’un-Lun to fight the Hand (13 episodes).",
+      "network": "Netflix"
+    },
+    {
+      "id": "def",
+      "title": "The Defenders",
+      "line": "m616",
+      "type": "series",
+      "released": "2017-08-18",
+      "time": 2016.2,
+      "when": "2016",
+      "summary": "Daredevil, Jessica Jones, Luke Cage and Iron Fist team up against the Hand (8 episodes).",
+      "network": "Netflix"
+    },
+    {
+      "id": "cw",
+      "title": "Captain America: Civil War",
+      "line": "m616",
+      "type": "film",
+      "released": "2016-05-06",
+      "time": 2016.3,
+      "when": "Spring 2016",
+      "summary": "The Sokovia Accords split the Avengers. Black Panther and Spider-Man debut."
+    },
+    {
+      "id": "bw",
+      "title": "Black Widow",
+      "line": "m616",
+      "type": "film",
+      "released": "2021-07-09",
+      "time": 2016.35,
+      "when": "2016",
+      "summary": "Natasha on the run after Civil War; Yelena and Red Guardian. Its post-credits scene is set in 2024: watch it later, after The Falcon and the Winter Soldier."
+    },
+    {
+      "id": "teamthor",
+      "title": "Team Thor and Team Thor: Part 2",
+      "line": "m616",
+      "type": "short",
+      "released": "2016-08",
+      "time": 2016.4,
+      "when": "2016",
+      "summary": "Mockumentary shorts: Thor shares a flat with Darryl while the Avengers fight over the Accords."
+    },
+    {
+      "id": "aos3c",
+      "title": "Agents of S.H.I.E.L.D. · S3 Ep 20–22",
+      "shortTitle": "S.H.I.E.L.D. S3 Ep 20–22",
+      "line": "m616",
+      "type": "series",
+      "released": "2016-05-03",
+      "time": 2016.45,
+      "when": "Spring 2016",
+      "summary": "From “Emancipation”: the Accords become law; Hive is defeated.",
+      "network": "ABC"
+    },
+    {
+      "id": "bp",
+      "title": "Black Panther",
+      "line": "m616",
+      "type": "film",
+      "released": "2018-02-16",
+      "time": 2016.5,
+      "when": "2016",
+      "summary": "T’Challa takes the throne a week after Civil War and faces Killmonger."
+    },
+    {
+      "id": "pun1",
+      "title": "The Punisher · Season 1",
+      "line": "m616",
+      "type": "series",
+      "released": "2017-11-17",
+      "time": 2016.55,
+      "when": "2016",
+      "summary": "Frank Castle after The Defenders; Billy Russo (13 episodes).",
+      "network": "Netflix"
+    },
+    {
+      "id": "hc",
+      "title": "Spider-Man: Homecoming",
+      "line": "m616",
+      "type": "film",
+      "released": "2017-07-07",
+      "time": 2016.6,
+      "when": "Autumn 2016",
+      "summary": "Peter Parker vs the Vulture, with Tony Stark as mentor. Scorpion (Michael Mando) is set up."
+    },
+    {
+      "id": "aos4a",
+      "title": "Agents of S.H.I.E.L.D. · S4 Ep 1–6",
+      "shortTitle": "S.H.I.E.L.D. S4 Ep 1–6",
+      "line": "m616",
+      "type": "series",
+      "released": "2016-09-20",
+      "time": 2016.7,
+      "when": "Autumn 2016",
+      "summary": "Ghost Rider (Robbie Reyes) and the Darkhold.",
+      "network": "ABC"
+    },
+    {
+      "id": "ds",
+      "title": "Doctor Strange",
+      "line": "m616",
+      "type": "film",
+      "released": "2016-11-04",
+      "time": 2016.8,
+      "when": "2016–17",
+      "summary": "Stephen Strange, the Ancient One and the Time Stone."
+    },
+    {
+      "id": "aos4b",
+      "title": "Agents of S.H.I.E.L.D. · S4 Ep 7–8",
+      "shortTitle": "S.H.I.E.L.D. S4 Ep 7–8",
+      "line": "m616",
+      "type": "series",
+      "released": "2016-11",
+      "time": 2016.9,
+      "when": "Late 2016",
+      "summary": "End of the Ghost Rider arc.",
+      "network": "ABC"
+    },
+    {
+      "id": "slingshot",
+      "title": "Agents of S.H.I.E.L.D.: Slingshot",
+      "line": "m616",
+      "type": "short",
+      "released": "2016-12-13",
+      "time": 2016.92,
+      "when": "Late 2016",
+      "summary": "Six-part web series: Yo-Yo Rodriguez on a mission under the Sokovia Accords.",
+      "network": "ABC web"
+    },
+    {
+      "id": "aos4c",
+      "title": "Agents of S.H.I.E.L.D. · S4 Ep 9–22",
+      "shortTitle": "S.H.I.E.L.D. S4 Ep 9–22",
+      "line": "m616",
+      "type": "series",
+      "released": "2017-01-10",
+      "time": 2017,
+      "when": "2017",
+      "summary": "Life Model Decoys and the Framework.",
+      "network": "ABC"
+    },
+    {
+      "id": "rag",
+      "title": "Thor: Ragnarok",
+      "line": "m616",
+      "type": "film",
+      "released": "2017-11-03",
+      "time": 2017.3,
+      "when": "2017",
+      "summary": "Hela destroys Asgard; Thor and Hulk on Sakaar."
+    },
+    {
+      "id": "darryl",
+      "title": "Team Darryl",
+      "line": "m616",
+      "type": "short",
+      "released": "2018-02",
+      "time": 2017.35,
+      "when": "2017",
+      "summary": "Short: Darryl’s new flatmate is the Grandmaster, after Ragnarok."
+    },
+    {
+      "id": "inhumans",
+      "title": "Inhumans",
+      "line": "m616",
+      "type": "series",
+      "released": "2017-09-29",
+      "time": 2017.45,
+      "when": "2017",
+      "summary": "Black Bolt’s royal family flees Attilan for Hawaii (8 episodes).",
+      "network": "ABC"
+    },
+    {
+      "id": "run1",
+      "title": "Runaways · Season 1",
+      "line": "m616",
+      "type": "series",
+      "released": "2017-11-21",
+      "time": 2017.5,
+      "when": "2017",
+      "summary": "Hulu: teenagers discover their parents are a cult called PRIDE (10 episodes).",
+      "network": "Hulu"
+    },
+    {
+      "id": "aos5a",
+      "title": "Agents of S.H.I.E.L.D. · S5 Ep 1–10",
+      "shortTitle": "S.H.I.E.L.D. S5 Ep 1–10",
+      "line": "m616",
+      "type": "series",
+      "released": "2017-12-01",
+      "time": 2017.6,
+      "when": "2018 → 2091",
+      "summary": "The team is abducted to a future Lighthouse where Earth has been destroyed. Up to “Past Life”.",
+      "network": "ABC"
+    },
+    {
+      "id": "jj2",
+      "title": "Jessica Jones · Season 2",
+      "line": "m616",
+      "type": "series",
+      "released": "2018-03-08",
+      "time": 2017.7,
+      "when": "2017",
+      "summary": "Jessica investigates IGH and her mother (13 episodes).",
+      "network": "Netflix"
+    },
+    {
+      "id": "aos5b",
+      "title": "Agents of S.H.I.E.L.D. · S5 Ep 11–18",
+      "shortTitle": "S.H.I.E.L.D. S5 Ep 11–18",
+      "line": "m616",
+      "type": "series",
+      "released": "2018-03-02",
+      "time": 2017.8,
+      "when": "2018",
+      "summary": "Back in the present: General Hale and Glenn Talbot.",
+      "network": "ABC"
+    },
+    {
+      "id": "cd1",
+      "title": "Cloak & Dagger · Season 1",
+      "line": "m616",
+      "type": "series",
+      "released": "2018-06-07",
+      "time": 2017.85,
+      "when": "2018",
+      "summary": "Freeform: Tyrone and Tandy in New Orleans (10 episodes).",
+      "network": "Freeform"
+    },
+    {
+      "id": "cd2",
+      "title": "Cloak & Dagger · Season 2",
+      "line": "m616",
+      "type": "series",
+      "released": "2019-04-04",
+      "time": 2017.9,
+      "when": "2018",
+      "summary": "The Darkforce and Mayhem (10 episodes).",
+      "network": "Freeform"
+    },
+    {
+      "id": "lc2",
+      "title": "Luke Cage · Season 2",
+      "line": "m616",
+      "type": "series",
+      "released": "2018-06-22",
+      "time": 2017.95,
+      "when": "2018",
+      "summary": "Luke vs Bushmaster for Harlem (13 episodes).",
+      "network": "Netflix"
+    },
+    {
+      "id": "if2",
+      "title": "Iron Fist · Season 2",
+      "line": "m616",
+      "type": "series",
+      "released": "2018-09-07",
+      "time": 2018,
+      "when": "2018",
+      "summary": "Danny and Colleen vs Davos (10 episodes).",
+      "network": "Netflix"
+    },
+    {
+      "id": "dd3",
+      "title": "Daredevil · Season 3",
+      "line": "m616",
+      "type": "series",
+      "released": "2018-10-19",
+      "time": 2018.05,
+      "when": "2018",
+      "summary": "Fisk walks free; Bullseye is born (13 episodes).",
+      "network": "Netflix"
+    },
+    {
+      "id": "run2",
+      "title": "Runaways · Season 2",
+      "line": "m616",
+      "type": "series",
+      "released": "2018-12-21",
+      "time": 2018.1,
+      "when": "2018",
+      "summary": "The Runaways in hiding (13 episodes).",
+      "network": "Hulu"
+    },
+    {
+      "id": "pun2",
+      "title": "The Punisher · Season 2",
+      "line": "m616",
+      "type": "series",
+      "released": "2019-01-18",
+      "time": 2018.12,
+      "when": "2018",
+      "summary": "Frank vs Jigsaw and a religious hitman (13 episodes).",
+      "network": "Netflix"
+    },
+    {
+      "id": "jj3",
+      "title": "Jessica Jones · Season 3",
+      "line": "m616",
+      "type": "series",
+      "released": "2019-06-14",
+      "time": 2018.15,
+      "when": "2018",
+      "summary": "The final Netflix Marvel season: Jessica vs Gregory Salinger (13 episodes).",
+      "network": "Netflix"
+    },
+    {
+      "id": "helstrom",
+      "title": "Helstrom",
+      "line": "m616",
+      "type": "series",
+      "released": "2020-10-16",
+      "time": 2018.17,
+      "when": "Undated, c. 2018",
+      "summary": "Hulu: Daimon and Ana Helstrom hunt demons. Never ties to another title, so its place is a best fit.",
+      "network": "Hulu"
+    },
+    {
+      "id": "aw",
+      "title": "Ant-Man and the Wasp",
+      "line": "m616",
+      "type": "film",
+      "released": "2018-07-06",
+      "time": 2018.2,
+      "when": "2018",
+      "summary": "Janet van Dyne rescued from the Quantum Realm. Save the mid-credits scene for after Infinity War."
+    },
+    {
+      "id": "iw",
+      "title": "Avengers: Infinity War",
+      "line": "m616",
+      "type": "film",
+      "released": "2018-04-27",
+      "time": 2018.3,
+      "when": "2018",
+      "summary": "Thanos collects the stones and snaps half of all life away."
+    },
+    {
+      "id": "awpc",
+      "title": "Ant-Man and the Wasp · mid-credits scene",
+      "line": "m616",
+      "type": "film",
+      "released": "2018-07-06",
+      "time": 2018.31,
+      "when": "2018, the Snap",
+      "summary": "Scott is stranded in the Quantum Realm as the Snap hits."
+    },
+    {
+      "id": "cmpc",
+      "title": "Captain Marvel · mid-credits scene",
+      "line": "m616",
+      "type": "film",
+      "released": "2019-03-08",
+      "time": 2018.32,
+      "when": "2018, after the Snap",
+      "summary": "Carol answers Fury’s pager at Avengers HQ."
+    },
+    {
+      "id": "aos5c",
+      "title": "Agents of S.H.I.E.L.D. · S5 Ep 19–22",
+      "shortTitle": "S.H.I.E.L.D. S5 Ep 19–22",
+      "line": "m616",
+      "type": "series",
+      "released": "2018-04",
+      "time": 2018.35,
+      "when": "2018",
+      "summary": "From “Option Two” to the season-five finale “The End”, concurrent with Infinity War. The series never shows the Snap.",
+      "network": "ABC"
+    },
+    {
+      "id": "eg1",
+      "title": "Avengers: Endgame · opening act",
+      "line": "m616",
+      "type": "film",
+      "released": "2019-04-26",
+      "time": 2018.4,
+      "when": "2018",
+      "summary": "Up to “Five years later”: Tony returns to Earth and Thor kills Thanos. Pause here for the Blip-era shows."
+    },
+    {
+      "id": "aos6",
+      "title": "Agents of S.H.I.E.L.D. · Season 6",
+      "shortTitle": "S.H.I.E.L.D. Season 6",
+      "line": "m616",
+      "type": "series",
+      "released": "2019-05-10",
+      "time": 2019.4,
+      "when": "2019, during the Blip",
+      "summary": "Sarge and the Chronicoms. Set a year after season 5 and silent about the Snap (13 episodes).",
+      "network": "ABC"
+    },
+    {
+      "id": "aos7",
+      "title": "Agents of S.H.I.E.L.D. · Season 7",
+      "shortTitle": "S.H.I.E.L.D. Season 7",
+      "line": "m616",
+      "type": "series",
+      "released": "2020-05-27",
+      "time": 2019.5,
+      "when": "2019 + 1931–83",
+      "summary": "The team jumps through S.H.I.E.L.D.’s history to stop the Chronicoms. Series finale (13 episodes).",
+      "network": "ABC"
+    },
+    {
+      "id": "run3",
+      "title": "Runaways · Season 3",
+      "line": "m616",
+      "type": "series",
+      "released": "2019-12-13",
+      "time": 2019.6,
+      "when": "2019, during the Blip",
+      "summary": "Morgan le Fay; crosses over with Cloak & Dagger (10 episodes).",
+      "network": "Hulu"
+    },
+    {
+      "id": "eg2",
+      "title": "Avengers: Endgame · from “Five years later”",
+      "line": "m616",
+      "type": "film",
+      "released": "2019-04-26",
+      "time": 2023,
+      "when": "2023",
+      "summary": "The Time Heist undoes the Snap. Loki escapes with the Tesseract in 2012; Steve stays in the past with Peggy."
+    },
+    {
+      "id": "loki1",
+      "title": "Loki · Season 1",
+      "line": "m616",
+      "type": "series",
+      "released": "2021-06-09",
+      "time": 2023.01,
+      "when": "TVA, outside time",
+      "summary": "The 2012 variant Loki meets the TVA. Sylvie kills He Who Remains and the Sacred Timeline branches into a multiverse (6 episodes)."
+    },
+    {
+      "id": "wis1",
+      "title": "What If…? · Season 1",
+      "line": "anim",
+      "type": "animated",
+      "released": "2021-08-11",
+      "time": 2023.03,
+      "when": "Across the multiverse",
+      "summary": "Nine universes the Watcher observes, each split from a Sacred Timeline moment, ending in a two-part team-up against Infinity Ultron.",
+      "kind": "group"
+    },
+    {
+      "id": "wv",
+      "title": "WandaVision",
+      "line": "m616",
+      "type": "series",
+      "released": "2021-01-15",
+      "time": 2023.1,
+      "when": "2023",
+      "summary": "Wanda’s sitcom reality in Westview, three weeks after Endgame; White Vision (9 episodes)."
+    },
+    {
+      "id": "sc",
+      "title": "Shang-Chi and the Legend of the Ten Rings",
+      "line": "m616",
+      "type": "film",
+      "released": "2021-09-03",
+      "time": 2024,
+      "when": "2024",
+      "summary": "The real Mandarin, Wenwu, and his Ten Rings. Trevor Slattery returns."
+    },
+    {
+      "id": "wis2",
+      "title": "What If…? · Season 2",
+      "line": "anim",
+      "type": "animated",
+      "released": "2023-12-22",
+      "time": 2024.05,
+      "when": "Across the multiverse",
+      "summary": "Nine more universes; Captain Carter’s story continues and the finale pits her and Kahhori against Strange Supreme. Placed after Shang-Chi because episode 7 uses Wenwu and the Ten Rings; Disney+ lists all of What If…? after Loki.",
+      "kind": "group"
+    },
+    {
+      "id": "fws",
+      "title": "The Falcon and the Winter Soldier",
+      "line": "m616",
+      "type": "series",
+      "released": "2021-03-19",
+      "time": 2024.1,
+      "when": "2024",
+      "summary": "Sam Wilson takes up the shield; John Walker and Valentina debut (6 episodes)."
+    },
+    {
+      "id": "bwpc",
+      "title": "Black Widow · post-credits scene",
+      "line": "m616",
+      "type": "film",
+      "released": "2021-07-09",
+      "time": 2024.15,
+      "when": "2024",
+      "summary": "Yelena at Natasha’s grave; Valentina sends her after Clint Barton, setting up Hawkeye."
+    },
+    {
+      "id": "ffh",
+      "title": "Spider-Man: Far From Home",
+      "line": "m616",
+      "type": "film",
+      "released": "2019-07-02",
+      "time": 2024.3,
+      "when": "Summer 2024",
+      "summary": "Mysterio’s fake multiverse; Peter’s identity is exposed."
+    },
+    {
+      "id": "bugle",
+      "title": "TheDailyBugle.net (web clips)",
+      "line": "m616",
+      "type": "short",
+      "released": "2019",
+      "time": 2024.35,
+      "when": "2024",
+      "summary": "J. Jonah Jameson’s in-world rants, around Far From Home and No Way Home."
+    },
+    {
+      "id": "eternals",
+      "title": "Eternals",
+      "line": "m616",
+      "type": "film",
+      "released": "2021-11-05",
+      "time": 2024.4,
+      "when": "5000 BC → 2024",
+      "summary": "Ancient Celestial servants reunite to stop the Emergence."
+    },
+    {
+      "id": "nwh",
+      "title": "Spider-Man: No Way Home",
+      "line": "m616",
+      "type": "film",
+      "released": "2021-12-17",
+      "time": 2024.6,
+      "when": "Autumn – Christmas 2024",
+      "summary": "Strange’s botched spell pulls in Spider-Men and villains from the Raimi and Webb universes. Everyone forgets Peter Parker."
+    },
+    {
+      "id": "mom",
+      "title": "Doctor Strange in the Multiverse of Madness",
+      "line": "m616",
+      "type": "film",
+      "released": "2022-05-06",
+      "time": 2024.7,
+      "when": "2024–25 · Earth-616, 838 and more",
+      "summary": "Strange protects America Chavez, who can punch holes between universes, from a Darkhold-corrupted Scarlet Witch. The film names the MCU’s home universe Earth-616 on screen and visits at least ten other realities; only Earth-838 connects to anything else, so it is the one drawn as its own line.",
+      "places": [
+        {
+          "name": "Space between worlds",
+          "description": "Opening chase: Defender Strange and America fight for the Book of Vishanti. Defender Strange’s own universe is only mentioned."
+        },
+        {
+          "name": "Earth-616",
+          "description": "Strange’s home, named on screen as Earth-616 by the Illuminati."
+        },
+        {
+          "name": "Robot Earth",
+          "description": "Seconds-long glimpse during the fall through the multiverse."
+        },
+        {
+          "name": "Comic-art Earth",
+          "description": "Drawn like a comic book, a look that recalls Into the Spider-Verse. A visual nod only; it is not identified as Miles’ world."
+        },
+        {
+          "name": "Dinosaur Earth",
+          "description": "Prehistoric world, seen during the fall."
+        },
+        {
+          "name": "Ocean Earth",
+          "description": "A water-covered world, seen during the fall."
+        },
+        {
+          "name": "Giant-bee Earth",
+          "description": "Brief glimpse during the fall."
+        },
+        {
+          "name": "Cube Earth",
+          "description": "Strange briefly turns into cubes."
+        },
+        {
+          "name": "Paint Earth",
+          "description": "Strange and America become living paint; America says she has been there before."
+        },
+        {
+          "name": "Earth-838",
+          "description": "The Illuminati’s world, where most of the middle act is set. Drawn as its own line."
+        },
+        {
+          "name": "America Chavez’s home",
+          "description": "A utopia with her two mothers, seen in flashback. America says she has crossed more than 70 universes since."
+        },
+        {
+          "name": "Sinister Strange’s Earth",
+          "description": "A reality destroyed by an incursion, home to a Darkhold-corrupted Strange."
+        },
+        {
+          "name": "Dark Dimension",
+          "description": "Mid-credits: Clea (Charlize Theron) recruits Strange. A dimension rather than a universe, last seen in Doctor Strange (2016)."
+        }
+      ]
+    },
+    {
+      "id": "hawkeye",
+      "title": "Hawkeye",
+      "line": "m616",
+      "type": "series",
+      "released": "2021-11-24",
+      "time": 2024.95,
+      "when": "Christmas 2024",
+      "summary": "Clint and Kate Bishop; Yelena hunts Clint; Kingpin returns (6 episodes)."
+    },
+    {
+      "id": "mk",
+      "title": "Moon Knight",
+      "line": "m616",
+      "type": "series",
+      "released": "2022-03-30",
+      "time": 2025,
+      "when": "2025",
+      "summary": "Marc Spector, Steven Grant and Khonshu (6 episodes)."
+    },
+    {
+      "id": "wis3",
+      "title": "What If…? · Season 3",
+      "line": "anim",
+      "type": "animated",
+      "released": "2024-12-22",
+      "time": 2025.05,
+      "when": "Across the multiverse",
+      "summary": "The final eight episodes, ending in a two-part finale where Captain Carter’s team rescues the Watcher. Placed after Moon Knight because it uses Moon Knight, Sam as Captain America, Kate Bishop, Xialing, Quentin Beck and the Emergence; Disney+ lists all of What If…? after Loki.",
+      "kind": "group"
+    },
+    {
+      "id": "bpwf",
+      "title": "Black Panther: Wakanda Forever",
+      "line": "m616",
+      "type": "film",
+      "released": "2022-11-11",
+      "time": 2025.1,
+      "when": "2025",
+      "summary": "Shuri, Namor and Talokan; Riri Williams debuts."
+    },
+    {
+      "id": "echo",
+      "title": "Echo",
+      "line": "m616",
+      "type": "series",
+      "released": "2024-01-09",
+      "time": 2025.15,
+      "when": "2025",
+      "summary": "Maya Lopez goes home, five months after Hawkeye; Kingpin and Daredevil appear (5 episodes)."
+    },
+    {
+      "id": "shehulk",
+      "title": "She-Hulk: Attorney at Law",
+      "line": "m616",
+      "type": "series",
+      "released": "2022-08-18",
+      "time": 2025.2,
+      "when": "2025",
+      "summary": "Jen Walters’ law career; Matt Murdock guest-stars (9 episodes)."
+    },
+    {
+      "id": "msm",
+      "title": "Ms. Marvel",
+      "line": "m616",
+      "type": "series",
+      "released": "2022-06-08",
+      "time": 2025.3,
+      "when": "2025",
+      "summary": "Kamala Khan, revealed as a mutant (6 episodes)."
+    },
+    {
+      "id": "zombies",
+      "title": "Marvel Zombies",
+      "line": "anim",
+      "type": "animated",
+      "released": "2025-09-24",
+      "time": 2025.35,
+      "when": "Zombie universe",
+      "summary": "Survivors of the “What If… Zombies?!” reality fight zombified heroes (4 episodes). Placed after Ms. Marvel because its survivors include Kamala Khan, Riri Williams, Kate Bishop, Yelena and Shang-Chi; Disney+ lists it after What If…?."
+    },
+    {
+      "id": "tlt",
+      "title": "Thor: Love and Thunder",
+      "line": "m616",
+      "type": "film",
+      "released": "2022-07-08",
+      "time": 2025.4,
+      "when": "2025",
+      "summary": "Gorr the God Butcher; Jane Foster as Mighty Thor."
+    },
+    {
+      "id": "ironheart",
+      "title": "Ironheart",
+      "line": "m616",
+      "type": "series",
+      "released": "2025-06-24",
+      "time": 2025.45,
+      "when": "2025",
+      "summary": "Riri Williams, The Hood and Mephisto (6 episodes)."
+    },
+    {
+      "id": "wbn",
+      "title": "Werewolf by Night",
+      "line": "m616",
+      "type": "special",
+      "released": "2022-10-07",
+      "time": 2025.5,
+      "when": "2025",
+      "summary": "Special Presentation: Jack Russell, Elsa Bloodstone and Man-Thing."
+    },
+    {
+      "id": "holiday",
+      "title": "The Guardians of the Galaxy Holiday Special",
+      "line": "m616",
+      "type": "special",
+      "released": "2022-11-25",
+      "time": 2025.9,
+      "when": "Christmas 2025",
+      "summary": "Special Presentation: Kevin Bacon is kidnapped for Quill."
+    },
+    {
+      "id": "qm",
+      "title": "Ant-Man and the Wasp: Quantumania",
+      "line": "m616",
+      "type": "film",
+      "released": "2023-02-17",
+      "time": 2026.1,
+      "when": "2026",
+      "summary": "Kang in the Quantum Realm; post-credits Council of Kangs (a storyline Marvel later dropped)."
+    },
+    {
+      "id": "loki2",
+      "title": "Loki · Season 2",
+      "line": "m616",
+      "type": "series",
+      "released": "2023-10-05",
+      "time": 2026.15,
+      "when": "TVA, outside time",
+      "summary": "Loki becomes the God of Stories, holding the branching timelines together as a living tree (6 episodes). Placed after Quantumania because Victor Timely is introduced in its post-credits scene; Disney+ lists both Loki seasons together after Endgame."
+    },
+    {
+      "id": "gotg3",
+      "title": "Guardians of the Galaxy Vol. 3",
+      "line": "m616",
+      "type": "film",
+      "released": "2023-05-05",
+      "time": 2026.2,
+      "when": "2026",
+      "summary": "Rocket’s origin and the High Evolutionary."
+    },
+    {
+      "id": "si",
+      "title": "Secret Invasion",
+      "line": "m616",
+      "type": "series",
+      "released": "2023-06-21",
+      "time": 2026.3,
+      "when": "2026",
+      "summary": "Skrulls infiltrate Earth; Nick Fury’s reckoning (6 episodes)."
+    },
+    {
+      "id": "marvels",
+      "title": "The Marvels",
+      "line": "m616",
+      "type": "film",
+      "released": "2023-11-10",
+      "time": 2026.4,
+      "when": "2026",
+      "summary": "Carol, Monica and Kamala. Post-credits: Monica wakes in an X-Men universe with Kelsey Grammer’s Beast."
+    },
+    {
+      "id": "dw",
+      "title": "Deadpool & Wolverine",
+      "line": "fox",
+      "type": "film",
+      "released": "2024-07-26",
+      "time": 2026.45,
+      "when": "2024 · Earth-10005 & the Void",
+      "summary": "The TVA plans to prune Earth-10005 after its anchor, Logan, dies. Wade recruits a variant Wolverine; in the Void they meet the forgotten heroes of other studios’ films. Disney+ places it here in the viewing order."
+    },
+    {
+      "id": "agatha",
+      "title": "Agatha All Along",
+      "line": "m616",
+      "type": "series",
+      "released": "2024-09-18",
+      "time": 2026.5,
+      "when": "2026",
+      "summary": "Agatha and the Witches’ Road, three years after WandaVision; Billy Maximoff (9 episodes)."
+    },
+    {
+      "id": "ba1",
+      "title": "Daredevil: Born Again · Season 1",
+      "line": "m616",
+      "type": "series",
+      "released": "2025-03-04",
+      "time": 2026.6,
+      "when": "2026",
+      "summary": "Matt Murdock vs Mayor Wilson Fisk; Netflix’s Daredevil continues inside the MCU (9 episodes)."
+    },
+    {
+      "id": "banw",
+      "title": "Captain America: Brave New World",
+      "line": "m616",
+      "type": "film",
+      "released": "2025-02-14",
+      "time": 2027,
+      "when": "2027",
+      "summary": "Sam Wilson as Captain America; President Ross becomes the Red Hulk."
+    },
+    {
+      "id": "tbolts",
+      "title": "Thunderbolts*",
+      "line": "m616",
+      "type": "film",
+      "released": "2025-05-02",
+      "time": 2027.1,
+      "when": "2027",
+      "summary": "Yelena, Bucky and co. become the “New Avengers”. Save the post-credits scene: it is 14 months later."
+    },
+    {
+      "id": "wm",
+      "title": "Wonder Man",
+      "line": "m616",
+      "type": "series",
+      "released": "2026-01-27",
+      "time": 2027.2,
+      "when": "2027",
+      "summary": "Simon Williams tries to make it in Hollywood, with Trevor Slattery (8 episodes)."
+    },
+    {
+      "id": "ba2",
+      "title": "Daredevil: Born Again · Season 2",
+      "line": "m616",
+      "type": "series",
+      "released": "2026-03-24",
+      "time": 2027.3,
+      "when": "2027",
+      "summary": "Matt ends Fisk’s mayoralty but finishes in a jail cell. Jessica Jones and Luke Cage return (8 episodes)."
+    },
+    {
+      "id": "olk",
+      "title": "The Punisher: One Last Kill",
+      "line": "m616",
+      "type": "special",
+      "released": "2026-05-12",
+      "time": 2027.35,
+      "when": "2027",
+      "summary": "Special Presentation: Frank Castle against the Gnucci family, concurrent with Born Again season 2."
+    },
+    {
+      "id": "vq",
+      "title": "VisionQuest",
+      "line": "m616",
+      "type": "series",
+      "released": "2026-10-14",
+      "time": 2027.4,
+      "when": "2027",
+      "summary": "White Vision searches for answers, with Ultron (James Spader) in his head. Ends the WandaVision trilogy (8 episodes)."
+    },
+    {
+      "id": "bnd",
+      "title": "Spider-Man: Brand New Day",
+      "line": "m616",
+      "type": "film",
+      "released": "2026-07-31",
+      "time": 2028,
+      "when": "≈2028",
+      "summary": "A forgotten Peter Parker goes street-level with Hulk, the Punisher, Scorpion, Tombstone and the Hand. Post-credits: Ned’s Spidey Tracker finds Peter in deep space."
+    },
+    {
+      "id": "tbpc",
+      "title": "Thunderbolts* · post-credits scene",
+      "line": "m616",
+      "type": "film",
+      "released": "2025-05-02",
+      "time": 2028.1,
+      "when": "≈2028 (14 months on)",
+      "summary": "The New Avengers watch a ship from Earth-828 enter Earth-616’s atmosphere. Its order against Brand New Day isn’t confirmed."
+    },
+    {
+      "id": "encore",
+      "title": "Avengers: Endgame — Encore (new scenes)",
+      "line": "m616",
+      "type": "special",
+      "released": "2026-09-25",
+      "time": 2028.2,
+      "when": "1970 & ≈2028",
+      "summary": "Re-release with new scenes. Loki (in TVA uniform) visits Steve and Peggy; Doom takes Banner; the TVA sees Earth-10005 and Earth-1127 in an Incursion, then thousands more; Doom forges his mask."
+    },
+    {
+      "id": "doomsday",
+      "title": "Avengers: Doomsday",
+      "line": "m616",
+      "type": "film",
+      "released": "2026-12-18",
+      "time": 2028.5,
+      "when": "≈2028",
+      "summary": "Robert Downey Jr. as Doctor Doom. Heroes from three distinct universes (Earth-616, Earth-828’s Fantastic Four and Earth-10005’s X-Men) collide. Confirmed cast includes Hemsworth, Mackie, Stan, Pugh, Rudd, Hiddleston, Liu, Huerta Mejía, Pascal, Kirby, Quinn, Moss-Bachrach, Stewart, McKellen, Marsden, Romijn, Cumming, Grammer and Tatum; Chris Evans’ Steve Rogers appears in the teasers. Spider-Man, Doctor Strange, Deadpool and Wolverine are not officially confirmed."
+    },
+    {
+      "id": "ba3",
+      "title": "Daredevil: Born Again · Season 3",
+      "line": "m616",
+      "type": "series",
+      "released": "2027",
+      "time": 2028.6,
+      "when": "TBC",
+      "summary": "In production for 2027; the Defenders reunion is being set up."
+    },
+    {
+      "id": "sw",
+      "title": "Avengers: Secret Wars",
+      "line": "m616",
+      "type": "film",
+      "released": "2027-12-17",
+      "time": 2029,
+      "when": "TBC",
+      "summary": "The Russos’ finale to the Multiverse Saga."
+    },
+    {
+      "id": "e838v",
+      "title": "Earth-838: the Illuminati’s world",
+      "line": "e838",
+      "type": "film",
+      "released": "2022-05-06",
+      "time": 2024.71,
+      "when": "Seen in Multiverse of Madness",
+      "summary": "Not a separate title: the stretch of Multiverse of Madness set here. Food is free and green lights mean stop. The Illuminati (variants who share no story with their namesakes elsewhere) are Mordo (Sorcerer Supreme), Captain Carter, Black Bolt, Maria Rambeau’s Captain Marvel, John Krasinski’s Reed Richards (not the Earth-828 Reed) and Professor X; they once executed their own Strange after his Darkhold use triggered an incursion. Post-credits: Bruce Campbell’s Pizza Poppa.",
+      "kind": "visit",
+      "within": "mom"
+    },
+    {
+      "id": "wi1_1",
+      "title": "What If…? S1E1 · Captain Carter Were the First Avenger?",
+      "line": "anim",
+      "type": "animated",
+      "released": "2021-08-11",
+      "time": 1943.5,
+      "when": "1943–45, then present day",
+      "summary": "Peggy Carter takes the super-soldier serum and fights HYDRA as Captain Carter.",
+      "kind": "part",
+      "group": "wis1"
+    },
+    {
+      "id": "wi1_2",
+      "title": "What If…? S1E2 · T’Challa Became a Star-Lord?",
+      "line": "anim",
+      "type": "animated",
+      "released": "2021-08-18",
+      "time": 1988,
+      "when": "1988 → 2014",
+      "summary": "The Ravagers take T’Challa from Wakanda; he grows up a Robin Hood of the stars.",
+      "kind": "part",
+      "group": "wis1"
+    },
+    {
+      "id": "wi1_3",
+      "title": "What If…? S1E3 · The World Lost Its Mightiest Heroes?",
+      "line": "anim",
+      "type": "animated",
+      "released": "2021-08-25",
+      "time": 2011.05,
+      "when": "2011, Fury’s Big Week",
+      "summary": "The would-be Avengers are killed one by one before they can assemble.",
+      "kind": "part",
+      "group": "wis1"
+    },
+    {
+      "id": "wi1_4",
+      "title": "What If…? S1E4 · Doctor Strange Lost His Heart Instead of His Hands?",
+      "line": "anim",
+      "type": "animated",
+      "released": "2021-09-01",
+      "time": 2016.81,
+      "when": "2016 onward",
+      "summary": "Strange’s grief over Christine turns him into Strange Supreme, who destroys his own universe.",
+      "kind": "part",
+      "group": "wis1"
+    },
+    {
+      "id": "wi1_5",
+      "title": "What If…? S1E5 · Zombies?!",
+      "line": "anim",
+      "type": "animated",
+      "released": "2021-09-08",
+      "time": 2018.25,
+      "when": "2018",
+      "summary": "A quantum virus turns most heroes into zombies. Continued in Marvel Zombies.",
+      "kind": "part",
+      "group": "wis1"
+    },
+    {
+      "id": "wi1_6",
+      "title": "What If…? S1E6 · Killmonger Rescued Tony Stark?",
+      "line": "anim",
+      "type": "animated",
+      "released": "2021-09-15",
+      "time": 2010.01,
+      "when": "2010 → 2016",
+      "summary": "Killmonger saves Tony to win his trust, then manipulates his way to Wakanda’s throne.",
+      "kind": "part",
+      "group": "wis1"
+    },
+    {
+      "id": "wi1_7",
+      "title": "What If…? S1E7 · Thor Were an Only Child?",
+      "line": "anim",
+      "type": "animated",
+      "released": "2021-09-22",
+      "time": 2011.31,
+      "when": "2011",
+      "summary": "Thor, raised without Loki, throws a party on Earth; Howard the Duck and Darcy meet.",
+      "kind": "part",
+      "group": "wis1"
+    },
+    {
+      "id": "wi1_8",
+      "title": "What If…? S1E8 · Ultron Won?",
+      "line": "anim",
+      "type": "animated",
+      "released": "2021-09-29",
+      "time": 2015.31,
+      "when": "2015 onward",
+      "summary": "Ultron gains the Vision body and the Mind Stone, wipes out life and gathers all six stones.",
+      "kind": "part",
+      "group": "wis1"
+    },
+    {
+      "id": "wi1_9",
+      "title": "What If…? S1E9 · The Watcher Broke His Oath?",
+      "line": "anim",
+      "type": "animated",
+      "released": "2021-10-06",
+      "time": 2023.0305,
+      "when": "Across the multiverse",
+      "summary": "The Watcher assembles the Guardians of the Multiverse from earlier episodes to stop Infinity Ultron.",
+      "kind": "part",
+      "group": "wis1"
+    },
+    {
+      "id": "wi2_1",
+      "title": "What If…? S2E1 · Nebula Joined the Nova Corps?",
+      "line": "anim",
+      "type": "animated",
+      "released": "2023-12-22",
+      "time": 2014.41,
+      "when": "2014, then five years on",
+      "summary": "Nebula joins the Nova Corps after Ronan deposes Thanos and investigates on a locked-down Xandar.",
+      "kind": "part",
+      "group": "wis2"
+    },
+    {
+      "id": "wi2_2",
+      "title": "What If…? S2E2 · Peter Quill Attacked Earth’s Mightiest Heroes?",
+      "line": "anim",
+      "type": "animated",
+      "released": "2023-12-23",
+      "time": 1988.1,
+      "when": "1988",
+      "summary": "Ego raises young Peter, who is sent to attack Earth.",
+      "kind": "part",
+      "group": "wis2"
+    },
+    {
+      "id": "wi2_3",
+      "title": "What If…? S2E3 · Happy Hogan Saved Christmas?",
+      "line": "anim",
+      "type": "animated",
+      "released": "2023-12-24",
+      "time": 2015.4,
+      "when": "Christmas, Avengers Tower",
+      "summary": "Happy, dosed with Banner’s blood during Justin Hammer’s attack, becomes a Hulk-like brute.",
+      "kind": "part",
+      "group": "wis2"
+    },
+    {
+      "id": "wi2_4",
+      "title": "What If…? S2E4 · Iron Man Crashed into the Grandmaster?",
+      "line": "anim",
+      "type": "animated",
+      "released": "2023-12-25",
+      "time": 2012.01,
+      "when": "2012 → Sakaar",
+      "summary": "Tony, stranded on Sakaar, races to challenge the Grandmaster.",
+      "kind": "part",
+      "group": "wis2"
+    },
+    {
+      "id": "wi2_5",
+      "title": "What If…? S2E5 · Captain Carter Fought the Hydra Stomper?",
+      "line": "anim",
+      "type": "animated",
+      "released": "2023-12-26",
+      "time": 2012.5,
+      "when": "Present day, Carter’s world",
+      "summary": "Carter and Natasha take on Steve Rogers in the HYDRA Stomper and the Red Room.",
+      "kind": "part",
+      "group": "wis2"
+    },
+    {
+      "id": "wi2_6",
+      "title": "What If…? S2E6 · Kahhori Reshaped the World?",
+      "line": "anim",
+      "type": "animated",
+      "released": "2023-12-27",
+      "time": 1600,
+      "when": "1600s",
+      "summary": "The Tesseract lands in Mohawk lands, empowering Kahhori.",
+      "kind": "part",
+      "group": "wis2"
+    },
+    {
+      "id": "wi2_7",
+      "title": "What If…? S2E7 · Hela Found the Ten Rings?",
+      "line": "anim",
+      "type": "animated",
+      "released": "2023-12-28",
+      "time": 2017.31,
+      "when": "Centuries ago → present",
+      "summary": "Banished to Earth, Hela meets Wenwu and turns the Ten Rings on Asgard.",
+      "kind": "part",
+      "group": "wis2"
+    },
+    {
+      "id": "wi2_8",
+      "title": "What If…? S2E8 · The Avengers Assembled in 1602?",
+      "line": "anim",
+      "type": "animated",
+      "released": "2023-12-29",
+      "time": 1602,
+      "when": "1602",
+      "summary": "Captain Carter helps Renaissance versions of familiar heroes stop an incursion.",
+      "kind": "part",
+      "group": "wis2"
+    },
+    {
+      "id": "wi2_9",
+      "title": "What If…? S2E9 · Strange Supreme Intervened?",
+      "line": "anim",
+      "type": "animated",
+      "released": "2023-12-30",
+      "time": 2024.051,
+      "when": "Across the multiverse",
+      "summary": "Carter and Kahhori stop Strange Supreme, who is capturing variants to rebuild his lost universe.",
+      "kind": "part",
+      "group": "wis2"
+    },
+    {
+      "id": "wi3_1",
+      "title": "What If…? S3E1 · The Hulk Fought the Mech Avengers?",
+      "line": "anim",
+      "type": "animated",
+      "released": "2024-12-22",
+      "time": 2024.1,
+      "when": "Present day, the Gamma War",
+      "summary": "Sam Wilson’s Mech Avengers fight the Apex Hulk. Not tied to one Sacred Timeline moment.",
+      "kind": "part",
+      "group": "wis3"
+    },
+    {
+      "id": "wi3_2",
+      "title": "What If…? S3E2 · Agatha Went to Hollywood?",
+      "line": "anim",
+      "type": "animated",
+      "released": "2024-12-23",
+      "time": 1955,
+      "when": "Golden-age Hollywood",
+      "summary": "Agatha Harkness becomes a movie star, alongside Kingo and Howard Stark. Not tied to one Sacred Timeline moment.",
+      "kind": "part",
+      "group": "wis3"
+    },
+    {
+      "id": "wi3_3",
+      "title": "What If…? S3E3 · The Red Guardian Stopped the Winter Soldier?",
+      "line": "anim",
+      "type": "animated",
+      "released": "2024-12-24",
+      "time": 1991,
+      "when": "1991",
+      "summary": "Red Guardian saves Howard and Maria Stark and becomes Bucky’s ally on the run.",
+      "kind": "part",
+      "group": "wis3"
+    },
+    {
+      "id": "wi3_4",
+      "title": "What If…? S3E4 · Howard the Duck Got Hitched?",
+      "line": "anim",
+      "type": "animated",
+      "released": "2024-12-25",
+      "time": 2012.6,
+      "when": "Years after Thor’s party",
+      "summary": "Howard the Duck and Darcy, now married, protect their newborn, Byrdie.",
+      "kind": "part",
+      "group": "wis3"
+    },
+    {
+      "id": "wi3_5",
+      "title": "What If…? S3E5 · The Emergence Destroyed the Earth?",
+      "line": "anim",
+      "type": "animated",
+      "released": "2024-12-26",
+      "time": 2024.41,
+      "when": "2024 onward",
+      "summary": "The Celestial Tiamut emerges and shatters the Earth; Quentin Beck rules what is left.",
+      "kind": "part",
+      "group": "wis3"
+    },
+    {
+      "id": "wi3_6",
+      "title": "What If…? S3E6 · 1872?",
+      "line": "anim",
+      "type": "animated",
+      "released": "2024-12-27",
+      "time": 1872,
+      "when": "1872",
+      "summary": "A Western with Shang-Chi, Kate Bishop and Xialing against the Hood. Not tied to one Sacred Timeline moment.",
+      "kind": "part",
+      "group": "wis3"
+    },
+    {
+      "id": "wi3_7",
+      "title": "What If…? S3E7 · The Watcher Disappeared?",
+      "line": "anim",
+      "type": "animated",
+      "released": "2024-12-28",
+      "time": 2025.051,
+      "when": "Across the multiverse",
+      "summary": "Part 1 of the finale: Captain Carter assembles Kahhori, Storm and Byrdie as the Watcher is put on trial.",
+      "kind": "part",
+      "group": "wis3"
+    },
+    {
+      "id": "wi3_8",
+      "title": "What If…? S3E8 · What If… What If?",
+      "line": "anim",
+      "type": "animated",
+      "released": "2024-12-29",
+      "time": 2025.052,
+      "when": "Across the multiverse",
+      "summary": "Series finale: the team saves the Watcher from the Eminence, at Captain Carter’s cost.",
+      "kind": "part",
+      "group": "wis3"
+    },
+    {
+      "id": "xmfc",
+      "title": "X-Men: First Class",
+      "line": "fox",
+      "type": "film",
+      "released": "2011-06-03",
+      "time": 1962,
+      "when": "1962",
+      "summary": "Young Charles and Erik during the Cuban Missile Crisis."
+    },
+    {
+      "id": "dofp",
+      "title": "X-Men: Days of Future Past",
+      "line": "fox",
+      "type": "film",
+      "released": "2014-05-23",
+      "time": 1973,
+      "when": "1973 / 2023",
+      "summary": "Wolverine’s mind goes back to 1973 and rewrites history, splitting Fox’s continuity into original and revised timelines."
+    },
+    {
+      "id": "origins",
+      "title": "X-Men Origins: Wolverine",
+      "line": "fox",
+      "type": "film",
+      "released": "2009-05-01",
+      "time": 1979,
+      "when": "1845–1979",
+      "summary": "Logan’s past, Weapon X and the first Deadpool (original timeline)."
+    },
+    {
+      "id": "apoc",
+      "title": "X-Men: Apocalypse",
+      "line": "fox",
+      "type": "film",
+      "released": "2016-05-27",
+      "time": 1983,
+      "when": "1983",
+      "summary": "En Sabah Nur rises (revised timeline). Evan Peters’ Quicksilver."
+    },
+    {
+      "id": "dphx",
+      "title": "Dark Phoenix",
+      "line": "fox",
+      "type": "film",
+      "released": "2019-06-07",
+      "time": 1992,
+      "when": "1992",
+      "summary": "Jean Grey and the Phoenix Force (revised timeline)."
+    },
+    {
+      "id": "xm1",
+      "title": "X-Men",
+      "line": "fox",
+      "type": "film",
+      "released": "2000-07-14",
+      "time": 2002.5,
+      "when": "“Not too distant future”",
+      "summary": "Rogue and Wolverine join Xavier’s school; Magneto’s Statue of Liberty plot."
+    },
+    {
+      "id": "x2",
+      "title": "X2: X-Men United",
+      "line": "fox",
+      "type": "film",
+      "released": "2003-05-02",
+      "time": 2003.2,
+      "when": "≈2003",
+      "summary": "Stryker’s attack on the mansion; Nightcrawler (Alan Cumming) joins."
+    },
+    {
+      "id": "tls",
+      "title": "X-Men: The Last Stand",
+      "line": "fox",
+      "type": "film",
+      "released": "2006-05-26",
+      "time": 2006.2,
+      "when": "≈2006",
+      "summary": "The mutant cure and the Phoenix. Kelsey Grammer’s Beast."
+    },
+    {
+      "id": "wolv",
+      "title": "The Wolverine",
+      "line": "fox",
+      "type": "film",
+      "released": "2013-07-26",
+      "time": 2013.1,
+      "when": "After The Last Stand",
+      "summary": "Logan in Japan; mid-credits Xavier and Magneto lead into Days of Future Past."
+    },
+    {
+      "id": "dp",
+      "title": "Deadpool",
+      "line": "fox",
+      "type": "film",
+      "released": "2016-02-12",
+      "time": 2016.1,
+      "when": "2016",
+      "summary": "Wade Wilson’s origin."
+    },
+    {
+      "id": "dp2",
+      "title": "Deadpool 2",
+      "line": "fox",
+      "type": "film",
+      "released": "2018-05-18",
+      "time": 2018.1,
+      "when": "2018",
+      "summary": "Cable, Domino and X-Force."
+    },
+    {
+      "id": "nm",
+      "title": "The New Mutants",
+      "line": "fox",
+      "type": "film",
+      "released": "2020-08-28",
+      "time": 2019,
+      "when": "≈2019",
+      "summary": "Young mutants held in a hospital. Fox’s last X-Men film."
+    },
+    {
+      "id": "logan",
+      "title": "Logan",
+      "line": "fox",
+      "type": "film",
+      "released": "2017-03-03",
+      "time": 2029,
+      "when": "2029",
+      "summary": "An ageing Logan and Charles protect Laura (X-23). Logan’s death is what later destabilises Earth-10005."
+    },
+    {
+      "id": "blade",
+      "title": "Blade",
+      "line": "blade",
+      "type": "film",
+      "released": "1998-08-21",
+      "time": 1998,
+      "when": "1998",
+      "summary": "New Line: Wesley Snipes as the Daywalker."
+    },
+    {
+      "id": "blade2",
+      "title": "Blade II",
+      "line": "blade",
+      "type": "film",
+      "released": "2002-03-22",
+      "time": 2002.2,
+      "when": "2002",
+      "summary": "The Reapers."
+    },
+    {
+      "id": "dd03",
+      "title": "Daredevil (2003)",
+      "line": "dd03",
+      "type": "film",
+      "released": "2003-02-14",
+      "time": 2003.1,
+      "when": "2003",
+      "summary": "Fox: Ben Affleck’s Matt Murdock, Jennifer Garner’s Elektra."
+    },
+    {
+      "id": "blade3",
+      "title": "Blade: Trinity",
+      "line": "blade",
+      "type": "film",
+      "released": "2004-12-08",
+      "time": 2004.9,
+      "when": "2004",
+      "summary": "Blade vs Dracula."
+    },
+    {
+      "id": "elektra",
+      "title": "Elektra",
+      "line": "dd03",
+      "type": "film",
+      "released": "2005-01-14",
+      "time": 2005,
+      "when": "2005",
+      "summary": "Fox spin-off for Jennifer Garner’s assassin."
+    },
+    {
+      "id": "ff05",
+      "title": "Fantastic Four (2005)",
+      "line": "ff05",
+      "type": "film",
+      "released": "2005-07-08",
+      "time": 2005.5,
+      "when": "2005",
+      "summary": "Fox: Chris Evans as Johnny Storm."
+    },
+    {
+      "id": "ff07",
+      "title": "Fantastic Four: Rise of the Silver Surfer",
+      "line": "ff05",
+      "type": "film",
+      "released": "2007-06-15",
+      "time": 2007.5,
+      "when": "2007",
+      "summary": "Galactus and the Silver Surfer."
+    },
+    {
+      "id": "sm1",
+      "title": "Spider-Man",
+      "line": "raimi",
+      "type": "film",
+      "released": "2002-05-03",
+      "time": 2002,
+      "when": "2002",
+      "summary": "Tobey Maguire’s Peter Parker vs Willem Dafoe’s Green Goblin."
+    },
+    {
+      "id": "sm2",
+      "title": "Spider-Man 2",
+      "line": "raimi",
+      "type": "film",
+      "released": "2004-06-30",
+      "time": 2004,
+      "when": "2004",
+      "summary": "Alfred Molina’s Doctor Octopus."
+    },
+    {
+      "id": "sm3",
+      "title": "Spider-Man 3",
+      "line": "raimi",
+      "type": "film",
+      "released": "2007-05-04",
+      "time": 2007,
+      "when": "2007",
+      "summary": "Sandman, Venom and the black suit."
+    },
+    {
+      "id": "tasm",
+      "title": "The Amazing Spider-Man",
+      "line": "webb",
+      "type": "film",
+      "released": "2012-07-03",
+      "time": 2012.5,
+      "when": "2012",
+      "summary": "Andrew Garfield’s Peter vs Rhys Ifans’ Lizard."
+    },
+    {
+      "id": "tasm2",
+      "title": "The Amazing Spider-Man 2",
+      "line": "webb",
+      "type": "film",
+      "released": "2014-05-02",
+      "time": 2014.3,
+      "when": "2014",
+      "summary": "Jamie Foxx’s Electro; Gwen Stacy’s death."
+    },
+    {
+      "id": "mweb",
+      "title": "Madame Web",
+      "line": "ssu",
+      "type": "film",
+      "released": "2024-02-14",
+      "time": 2003.05,
+      "when": "2003",
+      "summary": "Cassandra Webb’s clairvoyance. No crossovers."
+    },
+    {
+      "id": "kraven",
+      "title": "Kraven the Hunter",
+      "line": "ssu",
+      "type": "film",
+      "released": "2024-12-13",
+      "time": 2016.2,
+      "when": "Present day",
+      "summary": "Sergei Kravinoff’s origin. No crossovers."
+    },
+    {
+      "id": "venom",
+      "title": "Venom",
+      "line": "ssu",
+      "type": "film",
+      "released": "2018-10-05",
+      "time": 2018.7,
+      "when": "2018",
+      "summary": "Eddie Brock bonds with the symbiote."
+    },
+    {
+      "id": "ltbc",
+      "title": "Venom: Let There Be Carnage",
+      "line": "ssu",
+      "type": "film",
+      "released": "2021-10-01",
+      "time": 2021,
+      "when": "2021",
+      "summary": "Cletus Kasady and Carnage. Mid-credits: Eddie and Venom are yanked into Earth-616."
+    },
+    {
+      "id": "morbius",
+      "title": "Morbius",
+      "line": "ssu",
+      "type": "film",
+      "released": "2022-04-01",
+      "time": 2022,
+      "when": "2022",
+      "summary": "The living vampire. Post-credits: Michael Keaton’s Vulture arrives from Earth-616."
+    },
+    {
+      "id": "venom3",
+      "title": "Venom: The Last Dance",
+      "line": "ssu",
+      "type": "film",
+      "released": "2024-10-25",
+      "time": 2024.8,
+      "when": "2024",
+      "summary": "Back home after No Way Home, Eddie and Venom are hunted by Knull’s Xenophages."
+    },
+    {
+      "id": "itsv",
+      "title": "Spider-Man: Into the Spider-Verse",
+      "line": "sv",
+      "type": "film",
+      "released": "2018-12-14",
+      "time": 2018.9,
+      "when": "Earth-1610",
+      "summary": "Miles Morales meets Spider-People from other dimensions."
+    },
+    {
+      "id": "atsv",
+      "title": "Spider-Man: Across the Spider-Verse",
+      "line": "sv",
+      "type": "film",
+      "released": "2023-06-02",
+      "time": 2023,
+      "when": "Spider-Society",
+      "summary": "Miguel O’Hara’s canon events. Name-checks Earth-199999’s No Way Home breach; live-action cameos tie it to Sony and Marvel films."
+    },
+    {
+      "id": "btsv",
+      "title": "Spider-Man: Beyond the Spider-Verse",
+      "line": "sv",
+      "type": "film",
+      "released": "2027-06-18",
+      "time": 2023.5,
+      "when": "TBC",
+      "summary": "Conclusion of Miles’ trilogy."
+    }
+  ],
+  "links": [
+    {
+      "from": "oscarter",
+      "to": "ac1",
+      "kind": "direct",
+      "label": "Peggy’s S.S.R. story continues in the series"
+    },
+    {
+      "from": "ac1",
+      "to": "ac2",
+      "kind": "direct",
+      "label": "Peggy heads to Los Angeles"
+    },
+    {
+      "from": "ac2",
+      "to": "eg2",
+      "kind": "reference",
+      "label": "James D’Arcy’s Edwin Jarvis cameos in Endgame’s 1970 heist"
+    },
+    {
+      "from": "avengers",
+      "to": "aos1a",
+      "kind": "direct",
+      "label": "Coulson, killed in The Avengers, is back alive"
+    },
+    {
+      "from": "tdw",
+      "to": "aos1b",
+      "kind": "direct",
+      "label": "“The Well” cleans up after the Battle of Greenwich"
+    },
+    {
+      "from": "catws",
+      "to": "aos1c",
+      "kind": "direct",
+      "label": "“Turn, Turn, Turn” plays out during HYDRA’s uprising"
+    },
+    {
+      "from": "aou",
+      "to": "aos2c",
+      "kind": "direct",
+      "label": "The aftermath of Sokovia; Coulson’s helicarrier"
+    },
+    {
+      "from": "aos2b",
+      "to": "aou",
+      "kind": "direct",
+      "label": "“The Dirty Half Dozen” leads into the film"
+    },
+    {
+      "from": "cw",
+      "to": "aos3c",
+      "kind": "direct",
+      "label": "The Sokovia Accords become law"
+    },
+    {
+      "from": "e838v",
+      "to": "mom",
+      "kind": "direct",
+      "label": "Strange and America land here after the universe-hopping fall; Wanda dreamwalks into Wanda-838"
+    },
+    {
+      "from": "wv",
+      "to": "e838v",
+      "kind": "reference",
+      "label": "Wanda-838 is raising the Billy and Tommy that Wanda-616 lost in Westview"
+    },
+    {
+      "from": "mom",
+      "to": "agatha",
+      "kind": "direct",
+      "label": "Billy Maximoff’s story continues on Earth-616"
+    },
+    {
+      "from": "cd2",
+      "to": "run3",
+      "kind": "direct",
+      "label": "Cloak & Dagger cross over into Runaways season 3"
+    },
+    {
+      "from": "dd3",
+      "to": "nwh",
+      "kind": "direct",
+      "label": "Charlie Cox’s Matt Murdock defends Peter"
+    },
+    {
+      "from": "dd3",
+      "to": "hawkeye",
+      "kind": "direct",
+      "label": "Vincent D’Onofrio’s Kingpin returns"
+    },
+    {
+      "from": "dd3",
+      "to": "shehulk",
+      "kind": "direct",
+      "label": "Matt Murdock guest-stars"
+    },
+    {
+      "from": "dd3",
+      "to": "echo",
+      "kind": "direct",
+      "label": "Daredevil and Kingpin appear"
+    },
+    {
+      "from": "dd3",
+      "to": "ba1",
+      "kind": "direct",
+      "label": "Cox, D’Onofrio, Woll and Henson continue the Netflix story"
+    },
+    {
+      "from": "pun2",
+      "to": "ba1",
+      "kind": "direct",
+      "label": "Jon Bernthal’s Punisher returns"
+    },
+    {
+      "from": "jj3",
+      "to": "ba2",
+      "kind": "direct",
+      "label": "Krysten Ritter’s Jessica Jones returns"
+    },
+    {
+      "from": "lc2",
+      "to": "ba2",
+      "kind": "direct",
+      "label": "Mike Colter’s Luke Cage reappears in the finale"
+    },
+    {
+      "from": "pun2",
+      "to": "olk",
+      "kind": "direct",
+      "label": "Frank Castle’s solo special, with Karen Page"
+    },
+    {
+      "from": "olk",
+      "to": "bnd",
+      "kind": "direct",
+      "label": "The Punisher joins Spider-Man"
+    },
+    {
+      "from": "def",
+      "to": "bnd",
+      "kind": "reference",
+      "label": "The Hand returns, redesigned"
+    },
+    {
+      "from": "sm3",
+      "to": "nwh",
+      "kind": "direct",
+      "label": "Tobey Maguire’s Peter, Green Goblin, Doc Ock and Sandman"
+    },
+    {
+      "from": "tasm2",
+      "to": "nwh",
+      "kind": "direct",
+      "label": "Andrew Garfield’s Peter, Electro and the Lizard"
+    },
+    {
+      "from": "ltbc",
+      "to": "nwh",
+      "kind": "direct",
+      "label": "Eddie Brock is pulled into Earth-616 and leaves a symbiote fragment"
+    },
+    {
+      "from": "nwh",
+      "to": "venom3",
+      "kind": "direct",
+      "label": "Eddie and Venom sent home; The Last Dance picks up there"
+    },
+    {
+      "from": "nwh",
+      "to": "morbius",
+      "kind": "direct",
+      "label": "Michael Keaton’s Vulture is displaced into Sony’s universe"
+    },
+    {
+      "from": "venom",
+      "to": "atsv",
+      "kind": "reference",
+      "label": "Mrs. Chen’s live-action cameo"
+    },
+    {
+      "from": "nwh",
+      "to": "atsv",
+      "kind": "reference",
+      "label": "Miguel name-checks Earth-199999’s Strange and Spider-Man"
+    },
+    {
+      "from": "wi1_5",
+      "to": "zombies",
+      "kind": "direct",
+      "label": "Continues the zombie universe"
+    },
+    {
+      "from": "cafa",
+      "to": "wi1_1",
+      "kind": "branch",
+      "label": "Branches when Peggy takes the serum instead of Steve"
+    },
+    {
+      "from": "gotg",
+      "to": "wi1_2",
+      "kind": "branch",
+      "label": "Branches when Yondu’s Ravagers take T’Challa instead of Peter Quill"
+    },
+    {
+      "from": "im2",
+      "to": "wi1_3",
+      "kind": "branch",
+      "label": "Branches during Fury’s Big Week, when someone starts killing the would-be Avengers"
+    },
+    {
+      "from": "ds",
+      "to": "wi1_4",
+      "kind": "branch",
+      "label": "Branches when Strange loses Christine instead of his hands"
+    },
+    {
+      "from": "aw",
+      "to": "wi1_5",
+      "kind": "branch",
+      "label": "Branches when Janet returns from the Quantum Realm carrying a zombie virus"
+    },
+    {
+      "from": "im",
+      "to": "wi1_6",
+      "kind": "branch",
+      "label": "Branches when Killmonger saves Tony Stark from the Ten Rings ambush"
+    },
+    {
+      "from": "thor",
+      "to": "wi1_7",
+      "kind": "branch",
+      "label": "Branches when Thor is raised without Loki"
+    },
+    {
+      "from": "aou",
+      "to": "wi1_8",
+      "kind": "branch",
+      "label": "Branches when Ultron takes the Vision body"
+    },
+    {
+      "from": "gotg",
+      "to": "wi2_1",
+      "kind": "branch",
+      "label": "Branches when Ronan deposes Thanos"
+    },
+    {
+      "from": "gotg",
+      "to": "wi2_2",
+      "kind": "branch",
+      "label": "Branches when Yondu delivers young Peter to Ego"
+    },
+    {
+      "from": "avengers",
+      "to": "wi2_4",
+      "kind": "branch",
+      "label": "Branches when Tony’s missile run through the wormhole strands him on Sakaar"
+    },
+    {
+      "from": "rag",
+      "to": "wi2_6",
+      "kind": "branch",
+      "label": "Surtur destroys Asgard and the Tesseract falls to Earth"
+    },
+    {
+      "from": "rag",
+      "to": "wi2_7",
+      "kind": "branch",
+      "label": "Branches when Odin banishes Hela to Earth instead of imprisoning her"
+    },
+    {
+      "from": "iw",
+      "to": "wi2_8",
+      "kind": "branch",
+      "label": "Branches from an alternate Infinity War clash with Thanos"
+    },
+    {
+      "from": "cw",
+      "to": "wi3_3",
+      "kind": "branch",
+      "label": "Branches at the 1991 mission Civil War shows, when Red Guardian stops the Winter Soldier"
+    },
+    {
+      "from": "eternals",
+      "to": "wi3_5",
+      "kind": "branch",
+      "label": "Branches when the Eternals fail to stop the Emergence"
+    },
+    {
+      "from": "wi1_8",
+      "to": "wi1_9",
+      "kind": "direct",
+      "label": "Part 1 leads straight into part 2"
+    },
+    {
+      "from": "wi1_1",
+      "to": "wi1_9",
+      "kind": "direct",
+      "label": "Captain Carter joins the Guardians of the Multiverse"
+    },
+    {
+      "from": "wi1_2",
+      "to": "wi1_9",
+      "kind": "direct",
+      "label": "Star-Lord T’Challa joins"
+    },
+    {
+      "from": "wi1_4",
+      "to": "wi1_9",
+      "kind": "direct",
+      "label": "Strange Supreme joins"
+    },
+    {
+      "from": "wi1_6",
+      "to": "wi1_9",
+      "kind": "direct",
+      "label": "Killmonger joins, and is trapped with Zola"
+    },
+    {
+      "from": "wi1_7",
+      "to": "wi1_9",
+      "kind": "direct",
+      "label": "Party Thor joins"
+    },
+    {
+      "from": "wi1_9",
+      "to": "wi1_3",
+      "kind": "direct",
+      "label": "Black Widow from Ultron’s world is resettled in this universe"
+    },
+    {
+      "from": "wi1_9",
+      "to": "wi2_5",
+      "kind": "direct",
+      "label": "Mid-credits: Carter and Natasha find a HYDRA Stomper"
+    },
+    {
+      "from": "wi2_5",
+      "to": "wi2_8",
+      "kind": "direct",
+      "label": "Carter is pulled into the 1602 universe"
+    },
+    {
+      "from": "wi2_8",
+      "to": "wi2_9",
+      "kind": "direct",
+      "label": "Strange Supreme appears at the end"
+    },
+    {
+      "from": "wi2_6",
+      "to": "wi2_9",
+      "kind": "direct",
+      "label": "Kahhori joins Carter"
+    },
+    {
+      "from": "wi1_4",
+      "to": "wi2_9",
+      "kind": "direct",
+      "label": "Strange Supreme is collecting variants"
+    },
+    {
+      "from": "wi2_7",
+      "to": "wi2_9",
+      "kind": "direct",
+      "label": "Hela and Wenwu are among the captured variants"
+    },
+    {
+      "from": "wi1_7",
+      "to": "wi3_4",
+      "kind": "direct",
+      "label": "Howard the Duck and Darcy, from Thor’s party, marry"
+    },
+    {
+      "from": "wi2_9",
+      "to": "wi3_7",
+      "kind": "direct",
+      "label": "Captain Carter, back home, is called on again"
+    },
+    {
+      "from": "wi2_6",
+      "to": "wi3_7",
+      "kind": "direct",
+      "label": "Kahhori joins Carter’s team"
+    },
+    {
+      "from": "wi3_4",
+      "to": "wi3_7",
+      "kind": "direct",
+      "label": "Byrdie, Howard and Darcy’s daughter, now grown, joins"
+    },
+    {
+      "from": "wi3_7",
+      "to": "wi3_8",
+      "kind": "direct",
+      "label": "Part 1 leads straight into part 2"
+    },
+    {
+      "from": "dofp",
+      "to": "apoc",
+      "kind": "direct",
+      "label": "The revised timeline begins"
+    },
+    {
+      "from": "wolv",
+      "to": "dofp",
+      "kind": "direct",
+      "label": "Mid-credits scene leads into Days of Future Past"
+    },
+    {
+      "from": "blade3",
+      "to": "dw",
+      "kind": "direct",
+      "label": "Wesley Snipes’ Blade, in the Void"
+    },
+    {
+      "from": "elektra",
+      "to": "dw",
+      "kind": "direct",
+      "label": "Jennifer Garner’s Elektra, in the Void"
+    },
+    {
+      "from": "ff07",
+      "to": "dw",
+      "kind": "direct",
+      "label": "Chris Evans’ Johnny Storm, in the Void"
+    },
+    {
+      "from": "dd03",
+      "to": "elektra",
+      "kind": "direct",
+      "label": "Spin-off"
+    },
+    {
+      "from": "logan",
+      "to": "dw",
+      "kind": "direct",
+      "label": "Logan’s death destabilises Earth-10005; Dafne Keen’s X-23 returns"
+    },
+    {
+      "from": "dp2",
+      "to": "dw",
+      "kind": "direct",
+      "label": "Wade Wilson’s story continues"
+    },
+    {
+      "from": "loki2",
+      "to": "dw",
+      "kind": "direct",
+      "label": "The TVA, after Loki’s tree, targets Earth-10005"
+    },
+    {
+      "from": "dw",
+      "to": "encore",
+      "kind": "direct",
+      "label": "The TVA tracks an Incursion between Earth-10005 and Earth-1127"
+    },
+    {
+      "from": "dw",
+      "to": "doomsday",
+      "kind": "direct",
+      "label": "Channing Tatum’s Gambit and Earth-10005’s X-Men: Stewart, McKellen, Marsden, Romijn, Cumming, Grammer"
+    },
+    {
+      "from": "ff",
+      "to": "tbpc",
+      "kind": "direct",
+      "label": "Earth-828’s ship enters Earth-616"
+    },
+    {
+      "from": "ff",
+      "to": "doomsday",
+      "kind": "direct",
+      "label": "Reed, Sue, Johnny and Ben join; Doom already has his eye on Franklin"
+    },
+    {
+      "from": "tbolts",
+      "to": "tbpc",
+      "kind": "direct",
+      "label": "Fourteen months later"
+    },
+    {
+      "from": "tbpc",
+      "to": "doomsday",
+      "kind": "direct",
+      "label": "The “New Avengers” assemble"
+    },
+    {
+      "from": "bnd",
+      "to": "encore",
+      "kind": "direct",
+      "label": "Banner, sealed away after Brand New Day, is taken by Doom"
+    },
+    {
+      "from": "bnd",
+      "to": "doomsday",
+      "kind": "reference",
+      "label": "Post-credits tease: Peter is somewhere in space"
+    },
+    {
+      "from": "loki2",
+      "to": "encore",
+      "kind": "direct",
+      "label": "Loki, now running the TVA, appears in 1970"
+    },
+    {
+      "from": "encore",
+      "to": "doomsday",
+      "kind": "direct",
+      "label": "Doom, Loki and the collapsing multiverse set up Doomsday"
+    },
+    {
+      "from": "eg2",
+      "to": "loki1",
+      "kind": "direct",
+      "label": "Loki escapes with the Tesseract during the 2012 heist"
+    },
+    {
+      "from": "eg1",
+      "to": "eg2",
+      "kind": "direct",
+      "label": "Resume at “Five years later”"
+    },
+    {
+      "from": "iw",
+      "to": "eg1",
+      "kind": "direct",
+      "label": "Directly after the Snap"
+    },
+    {
+      "from": "qm",
+      "to": "loki2",
+      "kind": "direct",
+      "label": "Kang variants: Victor Timely and He Who Remains"
+    },
+    {
+      "from": "bpwf",
+      "to": "doomsday",
+      "kind": "direct",
+      "label": "Namor and M’Baku return"
+    },
+    {
+      "from": "doomsday",
+      "to": "sw",
+      "kind": "direct",
+      "label": "Concludes the Multiverse Saga"
+    },
+    {
+      "from": "wv",
+      "to": "agatha",
+      "kind": "direct",
+      "label": "Agatha’s spin-off"
+    },
+    {
+      "from": "wv",
+      "to": "vq",
+      "kind": "direct",
+      "label": "White Vision’s story, closing the WandaVision trilogy"
+    },
+    {
+      "from": "ahtk",
+      "to": "sc",
+      "kind": "direct",
+      "label": "Trevor Slattery and the real Mandarin"
+    },
+    {
+      "from": "sc",
+      "to": "wm",
+      "kind": "direct",
+      "label": "Trevor Slattery co-stars"
+    },
+    {
+      "from": "shehulk",
+      "to": "bnd",
+      "kind": "direct",
+      "label": "Bruce Banner/Hulk teams with Spider-Man"
+    },
+    {
+      "from": "ba2",
+      "to": "ba3",
+      "kind": "direct",
+      "label": "Matt jailed; the Defenders regroup"
+    },
+    {
+      "from": "msm",
+      "to": "marvels",
+      "kind": "direct",
+      "label": "Kamala joins Carol and Monica"
+    },
+    {
+      "from": "hc",
+      "to": "bnd",
+      "kind": "direct",
+      "label": "Michael Mando’s Scorpion finally returns"
+    },
+    {
+      "from": "bw",
+      "to": "bwpc",
+      "kind": "direct",
+      "label": "Yelena’s story resumes in 2024"
+    },
+    {
+      "from": "bwpc",
+      "to": "hawkeye",
+      "kind": "direct",
+      "label": "Yelena comes for Clint"
+    },
+    {
+      "from": "aw",
+      "to": "awpc",
+      "kind": "direct",
+      "label": "Scott enters the Quantum Realm"
+    },
+    {
+      "from": "cm",
+      "to": "cmpc",
+      "kind": "direct",
+      "label": "Fury’s pager reaches Carol"
+    },
+    {
+      "from": "dd2a",
+      "to": "pun1",
+      "kind": "direct",
+      "label": "Frank Castle’s story continues"
+    },
+    {
+      "from": "if1",
+      "to": "def",
+      "kind": "direct",
+      "label": "The Hand, after Iron Fist"
+    },
+    {
+      "from": "def",
+      "to": "pun1",
+      "kind": "direct",
+      "label": "Karen Page and Frank after The Defenders"
+    }
+  ],
+  "watchOrders": [
+    {
+      "id": "main",
+      "name": "Main continuity",
+      "description": "The Sacred Timeline with its Netflix and Marvel TV shows, plus the multiverse titles slotted in after the last title they rely on. Seasons are split into episode ranges where a film lands mid-season.",
+      "items": [
+        "eow",
+        "cafa",
+        "oscarter",
+        "ac1",
+        "ac2",
+        "ff",
+        "cm",
+        "im",
+        "im2",
+        "tih",
+        "funny",
+        "thor",
+        "consultant",
+        "avengers",
+        "item47",
+        "im3",
+        "ahtk",
+        "aos1a",
+        "tdw",
+        "aos1b",
+        "catws",
+        "aos1c",
+        "gotg",
+        "groot1",
+        "gotg2",
+        "groot2",
+        "dd1",
+        "aos2a",
+        "jj1",
+        "aos2b",
+        "aou",
+        "aos2c",
+        "antman",
+        "whih",
+        "dd2a",
+        "lc1a",
+        "dd2b",
+        "lc1b",
+        "dd2c",
+        "lc1c",
+        "aos3a",
+        "aos3b",
+        "if1",
+        "def",
+        "cw",
+        "bw",
+        "teamthor",
+        "aos3c",
+        "bp",
+        "pun1",
+        "hc",
+        "aos4a",
+        "ds",
+        "aos4b",
+        "slingshot",
+        "aos4c",
+        "rag",
+        "darryl",
+        "inhumans",
+        "run1",
+        "aos5a",
+        "jj2",
+        "aos5b",
+        "cd1",
+        "cd2",
+        "lc2",
+        "if2",
+        "dd3",
+        "run2",
+        "pun2",
+        "jj3",
+        "helstrom",
+        "aw",
+        "iw",
+        "awpc",
+        "cmpc",
+        "aos5c",
+        "eg1",
+        "aos6",
+        "aos7",
+        "run3",
+        "eg2",
+        "loki1",
+        "wis1",
+        "wv",
+        "sc",
+        "wis2",
+        "fws",
+        "bwpc",
+        "ffh",
+        "bugle",
+        "eternals",
+        "nwh",
+        "mom",
+        "hawkeye",
+        "mk",
+        "wis3",
+        "bpwf",
+        "echo",
+        "shehulk",
+        "msm",
+        "zombies",
+        "tlt",
+        "ironheart",
+        "wbn",
+        "holiday",
+        "qm",
+        "loki2",
+        "gotg3",
+        "si",
+        "marvels",
+        "dw",
+        "agatha",
+        "ba1",
+        "banw",
+        "tbolts",
+        "wm",
+        "ba2",
+        "olk",
+        "vq",
+        "bnd",
+        "tbpc",
+        "encore",
+        "doomsday",
+        "ba3",
+        "sw"
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "entry": "nwh",
+      "label": "No Way Home"
+    },
+    {
+      "entry": "mom",
+      "label": "Multiverse of Madness"
+    },
+    {
+      "entry": "marvels",
+      "label": "The Marvels"
+    },
+    {
+      "entry": "dw",
+      "label": "Deadpool & Wolverine"
+    },
+    {
+      "entry": "tbpc",
+      "label": "Thunderbolts* post-credits"
+    },
+    {
+      "entry": "ff",
+      "label": "Fantastic Four: First Steps"
+    },
+    {
+      "entry": "encore",
+      "label": "Endgame — Encore"
+    },
+    {
+      "entry": "doomsday",
+      "label": "Avengers: Doomsday"
+    },
+    {
+      "entry": "sw",
+      "label": "Avengers: Secret Wars"
+    }
+  ],
+  "notes": [
+    {
+      "heading": "Reading the map",
+      "paragraphs": [
+        "The viewing order follows the Disney+ MCU Timeline and Marvel’s official timeline book, with season and episode splits from the widely used fan chronology (for example *Agents of S.H.I.E.L.D.* S1 episodes 1–7, then *Thor: The Dark World*, then episodes 8–16). *Endgame* is split at “Five years later” so the shows set during the Blip fit between. Netflix and ABC seasons are only loosely dated, so their exact slots are best fits.",
+        "In-universe years follow Marvel’s official timeline where it gives one and are approximate elsewhere. Earth numbers come from Marvel.com, the films themselves, or Marvel’s reference guides; each line’s description says which. Earth-828 has its own calendar: *First Steps* is placed in its 1964, and its team reaches Earth-616 later, in the *Thunderbolts\\** post-credits scene. Alternate universes are placed by their own internal years.",
+        "Each *What If…?* episode is its own universe and sits beside the moment it branches from; the watch list keeps the show as three seasons, since each season builds to its finale. Alternate-universe shows (*What If…?* seasons 2–3, *Marvel Zombies*) and *Loki* season 2 sit after the last Sacred Timeline title they rely on, so no character appears before their debut; this departs from Disney+’s order and each card says why.",
+        "The Netflix Defenders shows and Marvel Television’s ABC, Hulu and Freeform series run on the Sacred Timeline line with their network shown on each card; the films rarely acknowledge the ABC shows, so their canon status is still debated. Links are drawn only where story content carries over: music, costume nods and same-actor variants are not links.",
+        "*Avengers: Doomsday* details are limited to what Marvel has confirmed or shown in trailers and in *Endgame: Encore*."
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "title": "Fantastic Four (2015)",
+      "reason": "Never crosses over."
+    },
+    {
+      "title": "Your Friendly Neighborhood Spider-Man",
+      "reason": "Its own alternate timeline with no crossover."
+    },
+    {
+      "title": "X-Men: The Animated Series and X-Men ’97",
+      "reason": "Only costume and music nods; neither appears in Multiverse of Madness’s universe-hopping."
+    },
+    {
+      "title": "Legion and The Gifted",
+      "reason": "Fox TV; never cross over."
+    },
+    {
+      "title": "Ghost Rider, Punisher and Hulk (2003) films",
+      "reason": "Never cross over."
+    },
+    {
+      "title": "Spider-Noir",
+      "reason": "Sony series; never crosses over."
+    },
+    {
+      "title": "LEGO specials and documentaries",
+      "reason": "Non-canon or non-narrative."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Direct: Disney+ MCU Timeline order",
+      "url": "https://thedirect.com/article/disney-plus-mcu-timeline-visionquest-season-1"
+    },
+    {
+      "title": "Big Glasgow Comic Page: season and episode splits",
+      "url": "https://www.bigglasgowcomicpage.com/the-mcu-timeline-in-chronological-order/"
+    },
+    {
+      "title": "GamesRadar: Agents of S.H.I.E.L.D. tie-in episodes",
+      "url": "https://gamesradar.com/mcu-timeline-marvel-movies-tv-shows"
+    },
+    {
+      "title": "Marvel.com: Avengers: Doomsday teasers",
+      "url": "https://www.marvel.com/articles/movies/avengers-doomsday-teaser-trailer"
+    },
+    {
+      "title": "Popverse: Doomsday’s “three distinct universes” synopsis",
+      "url": "https://www.thepopverse.com/movies-avengers-doomsday-synopsis-released-online-universes-colliding"
+    },
+    {
+      "title": "Entertainment Weekly: Doomsday cast",
+      "url": "https://www.aol.com/lifestyle/avengers-doomsday-confirms-main-cast-171557848.html"
+    },
+    {
+      "title": "Variety: Doomsday trailer",
+      "url": "https://au.variety.com/2026/film/trailers/avengers-doomsday-trailer-revealed-watch-38716/"
+    },
+    {
+      "title": "ComicBookMovie: Endgame: Encore new scenes",
+      "url": "https://comicbookmovie.com/avengers/avengers-endgame/avengers-endgame-encore-full-description-of-new-ending-and-three-post-credits-scenes-revealed-a230035"
+    },
+    {
+      "title": "Den of Geek: Brand New Day post-credits",
+      "url": "https://www.denofgeek.com/?p=1015592"
+    },
+    {
+      "title": "Disney+: Born Again S2 and One Last Kill",
+      "url": "https://www.disneyplus.com/explore/articles/daredevil-born-again-season-2"
+    },
+    {
+      "title": "Disney+: VisionQuest",
+      "url": "https://www.disneyplus.com/en-gb/explore/articles/marvel-visionquest"
+    },
+    {
+      "title": "Nerdist: Beyond the Spider-Verse date",
+      "url": "https://nerdist.com/article/spiderman-beyond-the-spider-verse-everything-we-know/"
+    }
+  ]
+}
