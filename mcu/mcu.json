@@ -120,12 +120,20 @@
       "description": "The retro-futurist reality of Marvel’s new Fantastic Four. Number given on screen in First Steps."
     },
     {
-      "id": "fox",
-      "name": "Fox X-Men",
+      "id": "foxo",
+      "name": "Fox X-Men · original timeline",
       "designation": "Earth-10005",
-      "subtitle": "X-Men and Deadpool films",
+      "subtitle": "First Class to Days of Future Past",
+      "color": "#b8860b",
+      "description": "Fox’s original X-Men history, from First Class (1962) through Origins, the first trilogy and The Wolverine to the ruined 2023 of Days of Future Past, which Wolverine undoes by changing 1973. First Class comes before that change, so the revised timeline shares it; Origins’ Weapon XI “Deadpool” belongs here, not to Deadpool’s own films."
+    },
+    {
+      "id": "fox",
+      "name": "Fox X-Men · revised timeline",
+      "designation": "Earth-10005",
+      "subtitle": "From Days of Future Past: Apocalypse, Deadpool, Logan",
       "color": "#e0a800",
-      "description": "Fox’s X-Men and Deadpool films. Days of Future Past rewrote this timeline. Earth-10005 is Marvel.com’s designation, and Deadpool & Wolverine uses it on screen."
+      "description": "The timeline Days of Future Past creates when Wolverine changes 1973: Apocalypse, Dark Phoenix, The New Mutants, both Deadpool films, Logan and Deadpool & Wolverine. Earth-10005 is Marvel.com’s designation, and Deadpool & Wolverine uses it on screen."
     },
     {
       "id": "blade",
@@ -192,6 +200,7 @@
         "m616",
         "e838",
         "e828",
+        "foxo",
         "fox",
         "blade",
         "dd03",
@@ -1919,7 +1928,7 @@
     {
       "id": "xmfc",
       "title": "X-Men: First Class",
-      "line": "fox",
+      "line": "foxo",
       "type": "film",
       "released": "2011-06-03",
       "time": 1962,
@@ -1929,17 +1938,44 @@
     {
       "id": "dofp",
       "title": "X-Men: Days of Future Past",
+      "line": "foxo",
+      "type": "film",
+      "released": "2014-05-23",
+      "time": 2023.0,
+      "when": "2023, with Wolverine’s mind sent back to 1973",
+      "summary": "In a ruined 2023, Kitty Pryde sends Wolverine’s mind back to 1973 to stop Mystique killing Bolivar Trask. It works: the original timeline ends and a revised one begins, in which Wolverine wakes in a happier 2023.",
+      "kind": "group"
+    },
+    {
+      "id": "dofp_f",
+      "title": "X-Men: Days of Future Past · the 2023 future",
+      "shortTitle": "Days of Future Past · 2023",
+      "line": "foxo",
+      "type": "film",
+      "released": "2014-05-23",
+      "time": 2023.0,
+      "when": "2023",
+      "kind": "part",
+      "group": "dofp",
+      "summary": "The Sentinel war’s last stand, where Wolverine is sent back. This is where the original timeline ends."
+    },
+    {
+      "id": "dofp_p",
+      "title": "X-Men: Days of Future Past · 1973",
+      "shortTitle": "Days of Future Past · 1973",
       "line": "fox",
       "type": "film",
       "released": "2014-05-23",
-      "time": 1973,
-      "when": "1973 / 2023",
-      "summary": "Wolverine’s mind goes back to 1973 and rewrites history, splitting Fox’s continuity into original and revised timelines."
+      "time": 1973.0,
+      "when": "1973",
+      "kind": "part",
+      "group": "dofp",
+      "summary": "Wolverine, young Charles and Erik stop Mystique killing Trask in Paris and Washington. History changes from here."
     },
     {
       "id": "origins",
       "title": "X-Men Origins: Wolverine",
-      "line": "fox",
+      "line": "foxo",
       "type": "film",
       "released": "2009-05-01",
       "time": 1979,
@@ -1969,7 +2005,7 @@
     {
       "id": "xm1",
       "title": "X-Men",
-      "line": "fox",
+      "line": "foxo",
       "type": "film",
       "released": "2000-07-14",
       "time": 2002.5,
@@ -1979,7 +2015,7 @@
     {
       "id": "x2",
       "title": "X2: X-Men United",
-      "line": "fox",
+      "line": "foxo",
       "type": "film",
       "released": "2003-05-02",
       "time": 2003.2,
@@ -1989,7 +2025,7 @@
     {
       "id": "tls",
       "title": "X-Men: The Last Stand",
-      "line": "fox",
+      "line": "foxo",
       "type": "film",
       "released": "2006-05-26",
       "time": 2006.2,
@@ -1999,7 +2035,7 @@
     {
       "id": "wolv",
       "title": "The Wolverine",
-      "line": "fox",
+      "line": "foxo",
       "type": "film",
       "released": "2013-07-26",
       "time": 2013.1,
@@ -2655,14 +2691,32 @@
       "label": "Part 1 leads straight into part 2"
     },
     {
-      "from": "dofp",
+      "from": "dofp_f",
+      "to": "dofp_p",
+      "kind": "branch",
+      "label": "Wolverine’s mind is sent back to 1973; saving Trask rewrites history into a new timeline"
+    },
+    {
+      "from": "xmfc",
+      "to": "dofp_p",
+      "kind": "direct",
+      "label": "First Class’s young Charles, Erik, Hank and Raven, ten years on"
+    },
+    {
+      "from": "origins",
+      "to": "dp2",
+      "kind": "reference",
+      "label": "Deadpool 2’s post-credits scene goes back and shoots Origins’ Weapon XI"
+    },
+    {
+      "from": "dofp_p",
       "to": "apoc",
       "kind": "direct",
-      "label": "The revised timeline begins"
+      "label": "The revised timeline continues ten years on"
     },
     {
       "from": "wolv",
-      "to": "dofp",
+      "to": "dofp_f",
       "kind": "direct",
       "label": "Mid-credits scene leads into Days of Future Past"
     },
@@ -3028,6 +3082,27 @@
         "ba3",
         "sw"
       ]
+    },
+    {
+      "id": "fox",
+      "name": "Fox X-Men saga",
+      "description": "The Fox X-Men and Deadpool films in story order: the original timeline up to Days of Future Past, then the revised timeline it creates, ending with Deadpool & Wolverine.",
+      "items": [
+        "xmfc",
+        "origins",
+        "xm1",
+        "x2",
+        "tls",
+        "wolv",
+        "dofp",
+        "apoc",
+        "dphx",
+        "dp",
+        "dp2",
+        "nm",
+        "logan",
+        "dw"
+      ]
     }
   ],
   "highlights": [
@@ -3076,6 +3151,7 @@
         "In-universe years follow Marvel’s official timeline where it gives one and are approximate elsewhere. Earth numbers come from Marvel.com, the films themselves, or Marvel’s reference guides; each line’s description says which. Earth-828 has its own calendar: *First Steps* is placed in its 1964, and its team reaches Earth-616 later, in the *Thunderbolts\\** post-credits scene. Alternate universes are placed by their own internal years.",
         "Each *What If…?* episode is its own universe and sits beside the moment it branches from; the watch list keeps the show as three seasons, since each season builds to its finale. Alternate-universe shows (*What If…?* seasons 2–3, *Marvel Zombies*) and *Loki* season 2 sit after the last Sacred Timeline title they rely on, so no character appears before their debut; this departs from Disney+’s order and each card says why.",
         "The Netflix Defenders shows and Marvel Television’s other ABC, Hulu and Freeform series run on the Sacred Timeline line with their network shown on each card. *Agents of S.H.I.E.L.D.* has its own non-canon line: it builds on the films, which never acknowledge it, so its tie-ins are drawn as one-way links from the films. Untick it, or use “Canon only”, to drop it from the map and the watch list. Links are drawn only where story content carries over: music, costume nods and same-actor variants are not links.",
+        "Fox’s X-Men films are split at *Days of Future Past*: the original timeline runs up to its ruined 2023, and the revised timeline (Earth-10005, Deadpool’s universe) starts in its 1973, with a branch link between the two halves of the film. *First Class* happens before the change, so it sits on the original line with a link into the revised one.",
         "*Avengers: Doomsday* details are limited to what Marvel has confirmed or shown in trailers and in *Endgame: Encore*."
       ]
     }
